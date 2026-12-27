@@ -1,0 +1,27 @@
+{
+  "playcheckScenario": 1,
+  "name": "Hide and seek plays through",
+  "suite": "Story",
+  "description": "Starts at the hide-and-seek checkpoint and finds both children.",
+  "tags": ["story"],
+  "mode": "play",
+  "timeout": 60,
+  "failOnRuntimeErrors": true,
+  "steps": [
+    { "action": "checkpoint", "id": "HideAndSeek" },
+    { "action": "scene", "id": "HideAndSeek" },
+    { "action": "exists", "target": "Workspace.Demo.Children.Robin" },
+    { "action": "exists", "target": "Workspace.Demo.Children.Sky" },
+    { "action": "objective", "id": "FindTheChildren" },
+    { "action": "exists", "target": "Workspace.Demo.HidingPlaces.Wardrobe.Prompt" },
+    { "action": "exists", "target": "Workspace.Demo.HidingPlaces.Curtains.Prompt" },
+    { "action": "prompt", "target": "Workspace.Demo.Children.Robin" },
+    { "action": "attribute", "target": "Workspace.Demo.Children.Robin", "name": "Found", "equals": true },
+    { "action": "objective", "id": "FindTheChildren" },
+    { "action": "prompt", "target": "Workspace.Demo.Children.Sky" },
+    { "action": "objectiveComplete", "id": "FindTheChildren" },
+    { "action": "scene", "id": "Bedtime" },
+    { "action": "objective", "id": "Sleep" },
+    { "action": "noRuntimeErrors" }
+  ]
+}

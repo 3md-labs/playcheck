@@ -1,0 +1,11 @@
+/build/
+/.release/
+/playcheck-reports/
+/roblox.yml
+/roblox.toml
+sourcemap.json
+*.rbxl.lock
+*.rbxlx.lock
+.DS_Store
+.vscode/
+.env*

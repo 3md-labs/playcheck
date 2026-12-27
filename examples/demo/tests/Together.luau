@@ -1,0 +1,26 @@
+-- Two simulated players. Studio opens extra windows while this suite runs.
+return function(pc)
+	pc.suite("Together", { mode = "multiplayer", players = 2, tags = { "multiplayer" } }, function(suite)
+		suite:test("both players spawn", function(t)
+			t.require.equal(#t:players(), 2)
+			t:character(1)
+			t:character(2)
+		end)
+
+		suite:test("the gate needs both players", function(t)
+			local gate = t:get("Workspace.Demo.Gate")
+			t:character(1):PivotTo(workspace.Demo.PlateA.CFrame + Vector3.new(0, 4, 0))
+			t.check.becomes(function() return workspace.Demo.PlateA:GetAttribute("Occupied") end, true, 5)
+			t.check.attribute(gate, "Open", false, "One player should not be enough")
+			t:character(2):PivotTo(workspace.Demo.PlateB.CFrame + Vector3.new(0, 4, 0))
+			t.check.becomes(function() return gate:GetAttribute("Open") end, true, 5)
+			t.check.becomes(function() return t:client(2):attribute("Workspace.Demo.Gate", "Open") end, true, 5, "Player 2's client should see the open gate")
+		end)
+
+		suite:test("the gate closes when a player leaves", function(t)
+			t:client(2):leave()
+			t.check.becomes(function() return workspace.Demo.Gate:GetAttribute("Open") end, false, 5)
+			t.check.equal(#t:players(), 1)
+		end)
+	end)
+end

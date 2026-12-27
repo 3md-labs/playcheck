@@ -1,0 +1,16 @@
+{
+  "name": "PlayCheck Demo",
+  "emitLegacyScripts": false,
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": { "$properties": { "StreamingEnabled": false }, "Demo": { "$path": "world/Demo.model.json" } },
+    "Lighting": { "$properties": { "ClockTime": 17.5, "Brightness": 2 } },
+    "ReplicatedStorage": { "DemoRemotes": { "$className": "Folder", "ShowObjective": { "$className": "RemoteEvent" }, "PressStart": { "$className": "RemoteEvent" } } },
+    "ServerScriptService": { "Game": { "$path": "server" } },
+    "StarterPlayer": { "StarterPlayerScripts": { "DemoClient": { "$path": "client/DemoClient.client.luau" } } },
+    "ServerStorage": {
+      "PlayCheckTests": { "$className": "Folder", "Code": { "$path": "tests" }, "Scenarios": { "$path": "scenarios" } },
+      "PlayCheckExtensions": { "$path": "extensions" }
+    }
+  }
+}

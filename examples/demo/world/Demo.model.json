@@ -1,0 +1,704 @@
+{
+  "ClassName": "Folder",
+  "Children": [
+    {
+      "Name": "Floor",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          120,
+          1,
+          120
+        ],
+        "Position": [
+          0,
+          0,
+          0
+        ],
+        "Color": [
+          0.36,
+          0.45,
+          0.36
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "Grass"
+      },
+      "Children": []
+    },
+    {
+      "Name": "Spawn",
+      "ClassName": "SpawnLocation",
+      "Properties": {
+        "Size": [
+          8,
+          1,
+          8
+        ],
+        "Position": [
+          0,
+          0.6,
+          30
+        ],
+        "Color": [
+          0.3,
+          0.32,
+          0.36
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "SmoothPlastic",
+        "Neutral": true,
+        "Duration": 0
+      },
+      "Children": []
+    },
+    {
+      "Name": "WallLeft",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          16,
+          10,
+          1
+        ],
+        "Position": [
+          -12,
+          5.5,
+          10
+        ],
+        "Color": [
+          0.72,
+          0.7,
+          0.66
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "SmoothPlastic"
+      },
+      "Children": []
+    },
+    {
+      "Name": "WallRight",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          16,
+          10,
+          1
+        ],
+        "Position": [
+          12,
+          5.5,
+          10
+        ],
+        "Color": [
+          0.72,
+          0.7,
+          0.66
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "SmoothPlastic"
+      },
+      "Children": []
+    },
+    {
+      "Name": "Door",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          8,
+          10,
+          1
+        ],
+        "Position": [
+          0,
+          5.5,
+          10
+        ],
+        "Color": [
+          0.45,
+          0.28,
+          0.16
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "Wood",
+        "Tags": {
+          "Tags": [
+            "Door"
+          ]
+        }
+      },
+      "attributes": {
+        "Open": false
+      },
+      "Children": [
+        {
+          "Name": "Prompt",
+          "ClassName": "ProximityPrompt",
+          "Properties": {
+            "ActionText": "Open",
+            "ObjectText": "Door",
+            "HoldDuration": 0.2,
+            "RequiresLineOfSight": false,
+            "MaxActivationDistance": 12
+          }
+        }
+      ]
+    },
+    {
+      "Name": "Button",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          2,
+          1,
+          2
+        ],
+        "Position": [
+          10,
+          1,
+          24
+        ],
+        "Color": [
+          0.8,
+          0.2,
+          0.2
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "SmoothPlastic"
+      },
+      "attributes": {
+        "Pressed": false
+      },
+      "Children": [
+        {
+          "Name": "Prompt",
+          "ClassName": "ProximityPrompt",
+          "Properties": {
+            "ActionText": "Press",
+            "ObjectText": "Button",
+            "HoldDuration": 0,
+            "RequiresLineOfSight": false,
+            "MaxActivationDistance": 12
+          }
+        }
+      ]
+    },
+    {
+      "Name": "Lantern",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          1,
+          2,
+          1
+        ],
+        "Position": [
+          -10,
+          1.5,
+          24
+        ],
+        "Color": [
+          0.95,
+          0.75,
+          0.3
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "Neon"
+      },
+      "Children": [
+        {
+          "Name": "Prompt",
+          "ClassName": "ProximityPrompt",
+          "Properties": {
+            "ActionText": "Take",
+            "ObjectText": "Lantern",
+            "HoldDuration": 0,
+            "RequiresLineOfSight": false,
+            "MaxActivationDistance": 12
+          }
+        }
+      ]
+    },
+    {
+      "Name": "Keeper",
+      "ClassName": "Model",
+      "Attributes": {
+        "Found": false
+      },
+      "Children": [
+        {
+          "Name": "HumanoidRootPart",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              2,
+              2,
+              1
+            ],
+            "Position": [
+              -16,
+              3,
+              28
+            ],
+            "Color": [
+              0.25,
+              0.35,
+              0.6
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic"
+          },
+          "Children": [
+            {
+              "Name": "Prompt",
+              "ClassName": "ProximityPrompt",
+              "Properties": {
+                "ActionText": "Talk",
+                "ObjectText": "Keeper",
+                "HoldDuration": 0,
+                "RequiresLineOfSight": false,
+                "MaxActivationDistance": 12
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Head",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.2,
+              1.2,
+              1.2
+            ],
+            "Position": [
+              -16,
+              4.6,
+              28
+            ],
+            "Color": [
+              0.95,
+              0.8,
+              0.65
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Humanoid",
+          "ClassName": "Humanoid",
+          "Properties": {
+            "DisplayName": "Keeper",
+            "RigType": "R6",
+            "RequiresNeck": false
+          }
+        }
+      ]
+    },
+    {
+      "Name": "Checkpoint",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          6,
+          0.4,
+          6
+        ],
+        "Position": [
+          0,
+          0.7,
+          -4
+        ],
+        "Color": [
+          0.3,
+          0.7,
+          0.75
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "SmoothPlastic"
+      },
+      "attributes": {
+        "Reached": false
+      },
+      "Children": []
+    },
+    {
+      "Name": "PlateA",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          5,
+          0.4,
+          5
+        ],
+        "Position": [
+          22,
+          0.7,
+          24
+        ],
+        "Color": [
+          0.6,
+          0.5,
+          0.8
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "SmoothPlastic"
+      },
+      "attributes": {
+        "Occupied": false
+      },
+      "Children": []
+    },
+    {
+      "Name": "PlateB",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          5,
+          0.4,
+          5
+        ],
+        "Position": [
+          34,
+          0.7,
+          24
+        ],
+        "Color": [
+          0.6,
+          0.5,
+          0.8
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "SmoothPlastic"
+      },
+      "attributes": {
+        "Occupied": false
+      },
+      "Children": []
+    },
+    {
+      "Name": "Gate",
+      "ClassName": "Part",
+      "Properties": {
+        "Size": [
+          14,
+          8,
+          1
+        ],
+        "Position": [
+          28,
+          4.5,
+          14
+        ],
+        "Color": [
+          0.4,
+          0.4,
+          0.45
+        ],
+        "Anchored": true,
+        "TopSurface": "Smooth",
+        "Material": "Metal"
+      },
+      "attributes": {
+        "Open": false
+      },
+      "Children": []
+    },
+    {
+      "Name": "HidingPlaces",
+      "ClassName": "Folder",
+      "Children": [
+        {
+          "Name": "Wardrobe",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4,
+              7,
+              2
+            ],
+            "Position": [
+              -14,
+              4,
+              -14
+            ],
+            "Color": [
+              0.4,
+              0.26,
+              0.16
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood"
+          },
+          "Children": [
+            {
+              "Name": "Prompt",
+              "ClassName": "ProximityPrompt",
+              "Properties": {
+                "ActionText": "Look inside",
+                "ObjectText": "Wardrobe",
+                "HoldDuration": 0,
+                "RequiresLineOfSight": false,
+                "MaxActivationDistance": 12
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Curtains",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              8,
+              0.6
+            ],
+            "Position": [
+              14,
+              4.5,
+              -14
+            ],
+            "Color": [
+              0.5,
+              0.2,
+              0.25
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Fabric"
+          },
+          "Children": [
+            {
+              "Name": "Prompt",
+              "ClassName": "ProximityPrompt",
+              "Properties": {
+                "ActionText": "Look behind",
+                "ObjectText": "Curtains",
+                "HoldDuration": 0,
+                "RequiresLineOfSight": false,
+                "MaxActivationDistance": 12
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Table",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6,
+              3,
+              4
+            ],
+            "Position": [
+              0,
+              2,
+              -20
+            ],
+            "Color": [
+              0.5,
+              0.35,
+              0.22
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood"
+          },
+          "Children": [
+            {
+              "Name": "Prompt",
+              "ClassName": "ProximityPrompt",
+              "Properties": {
+                "ActionText": "Look under",
+                "ObjectText": "Table",
+                "HoldDuration": 0,
+                "RequiresLineOfSight": false,
+                "MaxActivationDistance": 12
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Children",
+      "ClassName": "Folder",
+      "Children": [
+        {
+          "Name": "Robin",
+          "ClassName": "Model",
+          "Attributes": {
+            "Found": false
+          },
+          "Children": [
+            {
+              "Name": "HumanoidRootPart",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  2,
+                  2,
+                  1
+                ],
+                "Position": [
+                  -14,
+                  3,
+                  -18
+                ],
+                "Color": [
+                  0.85,
+                  0.5,
+                  0.2
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic"
+              },
+              "Children": [
+                {
+                  "Name": "Prompt",
+                  "ClassName": "ProximityPrompt",
+                  "Properties": {
+                    "ActionText": "Talk",
+                    "ObjectText": "Robin",
+                    "HoldDuration": 0,
+                    "RequiresLineOfSight": false,
+                    "MaxActivationDistance": 12
+                  }
+                }
+              ]
+            },
+            {
+              "Name": "Head",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  1.2,
+                  1.2,
+                  1.2
+                ],
+                "Position": [
+                  -14,
+                  4.6,
+                  -18
+                ],
+                "Color": [
+                  0.95,
+                  0.8,
+                  0.65
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Humanoid",
+              "ClassName": "Humanoid",
+              "Properties": {
+                "DisplayName": "Robin",
+                "RigType": "R6",
+                "RequiresNeck": false
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Sky",
+          "ClassName": "Model",
+          "Attributes": {
+            "Found": false
+          },
+          "Children": [
+            {
+              "Name": "HumanoidRootPart",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  2,
+                  2,
+                  1
+                ],
+                "Position": [
+                  14,
+                  3,
+                  -18
+                ],
+                "Color": [
+                  0.35,
+                  0.65,
+                  0.8
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic"
+              },
+              "Children": [
+                {
+                  "Name": "Prompt",
+                  "ClassName": "ProximityPrompt",
+                  "Properties": {
+                    "ActionText": "Talk",
+                    "ObjectText": "Sky",
+                    "HoldDuration": 0,
+                    "RequiresLineOfSight": false,
+                    "MaxActivationDistance": 12
+                  }
+                }
+              ]
+            },
+            {
+              "Name": "Head",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  1.2,
+                  1.2,
+                  1.2
+                ],
+                "Position": [
+                  14,
+                  4.6,
+                  -18
+                ],
+                "Color": [
+                  0.95,
+                  0.8,
+                  0.65
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic"
+              },
+              "Children": []
+            },
+            {
+              "Name": "Humanoid",
+              "ClassName": "Humanoid",
+              "Properties": {
+                "DisplayName": "Sky",
+                "RigType": "R6",
+                "RequiresNeck": false
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

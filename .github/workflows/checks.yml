@@ -1,0 +1,39 @@
+name: Checks
+
+# Static checks, unit tests and a build. GitHub's runners do not have Roblox
+# Studio, so gameplay tests are NOT run here.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Install tools
+        run: |
+          mkdir -p "$HOME/tools" && cd "$HOME/tools"
+          get() { curl -fsSL -o "$2" "https://github.com/$1" && echo "$3  $2" | sha256sum -c - && unzip -qo "$2"; }
+          get luau-lang/luau/releases/download/0.751/luau-ubuntu.zip luau.zip 5078ded062b0fbc9a9250974b4bcaa6cd10886c24ca4cefa75ef6ab6bd4af1e9
+          get rojo-rbx/rojo/releases/download/v7.7.1/rojo-7.7.1-linux-x86_64.zip rojo.zip 00feb4fa0829a1dd72b49df2639da519a352bfe13cadcd83969e2ba2bb5693c4
+          get JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-linux-x86_64.zip stylua.zip 0614b17b21f02f8ac6f39723c5a2f1920c3421ecefa4e5a79e0e7a871d821849
+          get Kampfkarren/selene/releases/download/0.33.0/selene-0.33.0-linux.zip selene.zip 713a9c35758e51ca008a00f6fdc2bdfe36504a04212f06e63013fa5a6fe41168
+          chmod +x luau luau-compile rojo stylua selene
+          echo "$HOME/tools" >> "$GITHUB_PATH"
+      - run: stylua --check src tests examples
+      - run: selene src tests/unit examples
+      - run: node scripts/test.mjs
+      - run: node scripts/build.mjs
+      - uses: actions/upload-artifact@v7
+        with:
+          name: PlayCheck
+          path: build/

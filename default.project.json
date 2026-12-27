@@ -1,0 +1,13 @@
+{
+  "name": "PlayCheck",
+  "emitLegacyScripts": true,
+  "tree": {
+    "$className": "Folder",
+    "Main": { "$path": "src/Main.server.luau" },
+    "core": { "$path": "src/core" },
+    "reporting": { "$path": "src/reporting" },
+    "runtime": { "$path": "src/runtime" },
+    "plugin": { "$path": "src/plugin" },
+    "ui": { "$path": "src/ui" }
+  }
+}

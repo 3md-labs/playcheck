@@ -1,0 +1,8 @@
+std = "roblox"
+
+[lints]
+# Short one-line callbacks and layout tables are used on purpose in the UI code.
+unused_variable = "warn"
+shadowing = "allow"
+multiple_statements = "allow"
+mixed_table = "allow"

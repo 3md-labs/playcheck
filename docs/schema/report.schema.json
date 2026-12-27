@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PlayCheck report",
+  "type": "object",
+  "required": ["schema", "tool", "runId", "outcome", "summary", "tests"],
+  "properties": {
+    "schema": { "const": 1 },
+    "tool": { "type": "object", "required": ["name", "version"], "properties": { "name": { "type": "string" }, "version": { "type": "string" } } },
+    "runId": { "type": "string" },
+    "label": { "type": "string" },
+    "project": { "type": "object" },
+    "git": { "type": "object" },
+    "startedAt": { "type": "string" },
+    "finishedAt": { "type": "string" },
+    "duration": { "type": "number" },
+    "outcome": { "enum": ["passed", "failed", "errored", "canceled", "empty"] },
+    "summary": {
+      "type": "object",
+      "required": ["total", "passed", "failed", "errored", "timedOut", "skipped", "canceled"],
+      "additionalProperties": { "type": "integer", "minimum": 0 }
+    },
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "status"],
+        "properties": {
+          "id": { "type": "string" },
+          "suite": { "type": "string" },
+          "name": { "type": "string" },
+          "status": { "enum": ["passed", "failed", "errored", "timedOut", "skipped", "canceled"] },
+          "flaky": { "type": "boolean" },
+          "duration": { "type": "number" },
+          "failures": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["message"],
+              "properties": {
+                "kind": { "enum": ["assertion", "exception", "configuration", "timeout", "cleanup", "runtime"] },
+                "message": { "type": "string" },
+                "expected": { "type": "string" },
+                "actual": { "type": "string" },
+                "subject": { "type": "string" },
+                "source": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "runtimeErrors": { "type": "array", "items": { "type": "object" } },
+    "performance": { "type": "array", "items": { "type": "object" } },
+    "infrastructure": { "type": "array", "items": { "type": "object" } },
+    "problems": { "type": "array", "items": { "type": "object" } }
+  }
+}
