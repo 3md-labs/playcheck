@@ -1,11 +1,11 @@
 # What has been tested
 
-Version 0.9.0, 27 December 2026, on Windows 11 with Studio 0.751.0.7511605. **Nothing has been tested on macOS.** Only one developer computer has been used so far.
+Version 0.9.0, 27 December 2026, on Windows 11 with Studio 0.751.0.7511605. **Nothing has been tested on macOS.** Only one developer computer has been used so far. This page describes the Windows beta release candidate, 0.9.0-rc.1.
 
 ## Results
 
 - **Outside Studio:** 47 unit tests of the engine and reports passed, and 5 of the companion.
-- **In Studio:** the demo's 28 tests ran in about 57 seconds over three sessions (server, one player, two players). 22 passed. The suite "Expected problems" gave its planned 2 failures, 2 errors, 1 timeout and 1 skip, and one test was correctly marked flaky.
+- **In Studio:** `PlayCheck.rbxm` was installed in the Plugins folder, and `PlayCheckDemo.rbxl` was opened from the build. Its 28 tests ran in about a minute over three sessions (server, one player, two players). 22 passed. The suite "Expected problems" gave its planned 2 failures, 2 errors, 1 timeout and 1 skip, and one test was correctly marked flaky.
 - **Size:** 1,000 small tests ran in under 16 seconds.
 
 ## By feature
@@ -16,7 +16,7 @@ Version 0.9.0, 27 December 2026, on Windows 11 with Studio 0.751.0.7511605. **No
 |---|---|---|---|
 | Finding tests, and problems in files | Yes | Yes | Syntax mistakes, errors, files that never finish loading, wrong contents, duplicate names |
 | Server and one-player sessions | Planning | Yes | |
-| Multiplayer | Planning | Yes, 2 players | 3 to 8 players: not tried |
+| Multiplayer | Planning | Yes, 2 and 3 players | **4 to 8 players: not tested.** Three players used nearly all of a 16 GB computer that also had two other projects open. |
 | Timeouts, retries, flaky, cleanup | Yes | Yes | Includes a script that never yields and a cleanup that never ends |
 | Cancelling | Yes | Yes | The Stop button, and Studio's own Stop |
 | Assertions | Yes | Many | Not every assertion was used in Studio |
@@ -28,13 +28,23 @@ Version 0.9.0, 27 December 2026, on Windows 11 with Studio 0.751.0.7511605. **No
 | History after restarting the plugin | No | Yes | |
 | Comparison | Yes | Yes | Checked by breaking the demo on purpose |
 | JSON, Markdown, HTML export | Yes | Yes | |
-| JSON import | Yes | Reading and refusing files | Choosing a file in Studio's dialog: not tried |
+| JSON import | Yes | Yes | Through Studio's file dialog, and refusing damaged files |
 | Saving a report in the place | No | Yes | |
 | Removing PlayCheck, and undo | No | Yes | |
 | Starter files | No | 6 of 7 | "Objectives, story and inventory" was not run as it is |
 | Every page, wide; main pages, narrow | No | Looked at | |
-| Companion | Yes | **No** | Tested with Node only. Sending from Studio has not been confirmed. |
-| Installing `PlayCheck.rbxm` in the Plugins folder | No | **No** | The same source was tested as a debug plugin. |
+| Companion | Yes | Yes | JSON, Markdown and HTML sent from Studio and saved. A missing token was refused. |
+| Installing `PlayCheck.rbxm` in the Plugins folder | No | Yes | Also with PlayCheck Pro installed beside it |
+| Joining a session that Studio starts late | No | Yes | Also with a build that forces this case in every session |
+| Installing from the Creator Store | No | **No** | Not published yet |
+| The GitHub workflow | No | No | Its commands were run by hand; it has never run on GitHub |
 | Screen readers, light theme | No | No | The interface is dark only |
+
+## Found by the release candidate tests, and fixed
+
+- The built demo place had every part at the same spot, so 8 more tests failed. The build now refuses such a file.
+- Studio sometimes loads plugins before a session counts as running. PlayCheck then never started its tests, and the session stayed open.
+- The companion could not be reached: Studio blocks `127.0.0.1` but allows `localhost`.
+- A run with a failed session said "0 tests need attention". It now says how many tests did not run.
 
 To repeat it, follow [Contributing](../CONTRIBUTING.md#test-in-studio).

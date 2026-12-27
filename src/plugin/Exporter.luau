@@ -40,16 +40,17 @@ function Exporter.saveInPlace(report: any, format: string): (boolean, any)
 end
 
 -- Sends the report to the optional PlayCheck companion on this computer. It
--- only ever contacts 127.0.0.1.
+-- only ever contacts localhost. Studio refuses the same address written as numbers.
 function Exporter.sendToCompanion(report: any, format: string, port: number, token: string): (boolean, string)
 	local ok, response = pcall(HttpService.RequestAsync, HttpService, {
-		Url = `http://127.0.0.1:{port}/report?name={HttpService:UrlEncode(Exporter.fileName(report, format))}`,
+		Url = `http://localhost:{port}/report?name={HttpService:UrlEncode(Exporter.fileName(report, format))}`,
 		Method = "POST",
 		Headers = { ["Content-Type"] = "text/plain", ["X-PlayCheck-Token"] = token },
 		Body = Exporter.text(report, format),
 	})
 	if not ok then
-		return false, `The companion could not be reached on port {port}. Start it with "node scripts/companion.mjs". Studio said: {response}`
+		return false,
+			`The companion could not be reached on port {port}. Start it with "node scripts/companion.mjs". If it is running, check that "Allow HTTP Requests" is on in Game Settings, Security. Studio said: {response}`
 	elseif not response.Success then
 		return false, `The companion refused the report: {response.Body}`
 	end

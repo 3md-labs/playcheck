@@ -10,7 +10,7 @@ Automated tests and playtest scenarios for Roblox Studio. Write a check once, th
 
 ## What it does
 
-- Starts real Studio test sessions by itself: server only, one player, or up to eight.
+- Starts real Studio test sessions by itself: server only, one player, or several (tested with up to three, allowed up to eight).
 - Presses keys, clicks buttons, holds proximity prompts, walks, respawns and disconnects players.
 - Checks objects, properties, attributes, events, objectives, story scenes and inventory.
 - Tells you what was expected, what happened, and which line to open.
@@ -23,7 +23,7 @@ It is free, MIT licensed and has no limits on tests, runs or exports.
 
 ## Install
 
-Version 0.9.0 is a preview and is not on the Creator Store yet.
+Version 0.9.0 is a beta for Windows and is not on the Creator Store yet. macOS is untested.
 
 1. Build `PlayCheck.rbxm` with `node scripts/build.mjs`, or download it from this repository's releases page once one is published.
 2. In Studio, open **Plugins**, then **Plugins Folder**, and put the file there.

@@ -6,14 +6,15 @@ import { fileURLToPath } from 'node:url'
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
 const part = (Name, Size, Position, Color, extra = {}, Children = []) => ({
   Name, ClassName: extra.ClassName ?? 'Part',
-  Properties: { Size, Position, Color, Anchored: extra.Anchored ?? true, TopSurface: 'Smooth', Material: extra.Material ?? 'SmoothPlastic', ...(extra.Tags ? { Tags: { Tags: extra.Tags } } : {}), ...(extra.Properties ?? {}) },
+  // CFrame, not Position: place files do not store Position.
+  Properties: { Size, CFrame: [...Position, 1, 0, 0, 0, 1, 0, 0, 0, 1], Color, Anchored: extra.Anchored ?? true, TopSurface: 'Smooth', Material: extra.Material ?? 'SmoothPlastic', ...(extra.Tags ? { Tags: { Tags: extra.Tags } } : {}), ...(extra.Properties ?? {}) },
   ...(extra.Attributes ? { attributes: extra.Attributes } : {}), Children
 })
 const prompt = (ActionText, ObjectText, HoldDuration = 0) => ({
   Name: 'Prompt', ClassName: 'ProximityPrompt', Properties: { ActionText, ObjectText, HoldDuration, RequiresLineOfSight: false, MaxActivationDistance: 12 }
 })
 const person = (Name, x, z, color) => ({
-  Name, ClassName: 'Model', Attributes: { Found: false }, Children: [
+  Name, ClassName: 'Model', attributes: { Found: false }, Children: [
     part('HumanoidRootPart', [2, 2, 1], [x, 3, z], color, {}, [prompt('Talk', Name)]),
     part('Head', [1.2, 1.2, 1.2], [x, 4.6, z], [0.95, 0.8, 0.65]),
     { Name: 'Humanoid', ClassName: 'Humanoid', Properties: { DisplayName: Name, RigType: 'R6', RequiresNeck: false } }

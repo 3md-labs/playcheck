@@ -9,7 +9,7 @@ We will confirm that we received it, tell you what we decide, and credit you if 
 ## What PlayCheck promises
 
 - It never downloads or runs code from the internet.
-- It makes no network request except to `127.0.0.1`, and only when you press **Send to companion**.
+- It makes no network request except to `localhost`, and only when you press **Send to companion**.
 - It never asks for a password, cookie or API key.
 - Project code runs only inside test sessions, not with plugin permissions in your open place.
 - It does nothing in a published game.

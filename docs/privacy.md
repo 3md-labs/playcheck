@@ -9,14 +9,14 @@ A report contains test names, file paths, object names, error messages, performa
 
 ## What PlayCheck sends
 
-Nothing, unless you press **Send to companion**. That sends the report you are looking at to `127.0.0.1`, which is your own computer. It has no analytics, no account and no server of ours. The code is open: `RequestAsync` appears once, in `src/plugin/Exporter.luau`.
+Nothing, unless you press **Send to companion**. That sends the report you are looking at to `localhost`, which is your own computer. It has no analytics, no account and no server of ours. The code is open: `RequestAsync` appears once, in `src/plugin/Exporter.luau`.
 
 ## Permissions Studio may ask for
 
 | Permission | Why |
 |---|---|
 | Script injection | To add starter files you choose, and to place the test runtime in a session. |
-| HTTP requests to 127.0.0.1 | Only for the optional companion. You can refuse it. |
+| HTTP requests to localhost | Only for the optional companion. You can refuse it. |
 
 ## What PlayCheck changes
 

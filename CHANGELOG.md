@@ -4,7 +4,7 @@ This project uses [semantic versioning](https://semver.org). Before 1.0, minor v
 
 ## 0.9.0 (unreleased)
 
-First public preview.
+First public beta, for Windows. Release candidate 1 was built on 27 December 2026.
 
 - Server, one-player and multiplayer test sessions, started and ended automatically.
 - Suites, tests, categories, hooks, retries, flaky detection, timeouts, isolation and cancelling.

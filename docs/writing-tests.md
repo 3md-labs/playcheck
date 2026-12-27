@@ -27,7 +27,7 @@ end
 |---|---|---|
 | `server` | A server with no players. The fastest. | Objects, modules, saved data, pathfinding |
 | `play` | A server and one player. The default. | Interaction, health, objectives, on-screen buttons |
-| `multiplayer` | A server and 2 to 8 players in separate windows. Slowest. | Anything between players, and players leaving |
+| `multiplayer` | A server and 2 to 8 players in separate windows. Slowest. More than 3 is untested. | Anything between players, and players leaving |
 
 PlayCheck groups tests by mode and player count so that it starts as few sessions as possible. Tests in the same session share the world, so each test should put back what it changes. `t:setProperty`, `t:setAttribute`, `t:track` and `t:cleanup` do that for you. If a test cannot clean up after itself, give it `isolate = true` for a session of its own.
 

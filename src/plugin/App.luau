@@ -49,16 +49,22 @@ end
 -- features: { id?, name?, addons?, pages?(App) -> pages, ready?(context) }
 function App.start(plugin: Plugin, root: Instance, features: any)
 	local addons = features.addons or {}
-	if RunService:IsRunning() then
+	-- Joins the PlayCheck session this copy of the plugin is running in, if any.
+	local function join(existing: any)
 		local session = Session.current()
 		-- When two editions are installed, only the one that started the session joins it.
 		if session and (session.edition or "PlayCheck") == (features.id or "PlayCheck") then
 			local runtime = Session.inject(root, addons)
-			Running.show(window(plugin, features, true), runtime, session)
+			if existing then existing.Enabled = true end
+			Running.show(existing or window(plugin, features, true), runtime, session)
+		elseif existing then
+			existing:Destroy()
 		end
+	end
+	if RunService:IsRunning() then
+		join(nil)
 		return
 	end
-	Session.cleanUp()
 
 	local store = Store.new(plugin, Project.identify())
 	local engine = Engine.new(root, store, addons)
@@ -89,7 +95,9 @@ function App.start(plugin: Plugin, root: Instance, features: any)
 	function context.importReport()
 		task.spawn(function()
 			local ok, file = pcall(function() return game:GetService("StudioService"):PromptImportFileAsync({ "json" }) end)
-			if ok and file then
+			if not ok then
+				store:notify(`Studio could not open the file: {tostring(file)}`, "bad")
+			elseif file then
 				local problem = store:importReport(file:GetBinaryContents())
 				store:notify(problem or "The report was added to your history.", if problem then "bad" else "good")
 			end
@@ -134,7 +142,29 @@ function App.start(plugin: Plugin, root: Instance, features: any)
 	local shell = Shell.new(widget, context, if features.pages then features.pages(App) else App.pages)
 	App.widget, App.shell = widget, shell
 	if features.ready then features.ready(context) end
+	local unloaded = false
+	-- Studio sometimes loads plugins into a session a moment before it counts as
+	-- running. This copy then looks like the editor's, so it keeps watching and
+	-- joins late. In the editor itself the wait never ends, and costs nothing.
+	task.spawn(function()
+		local started = os.clock()
+		local cleaned = false
+		while not unloaded do
+			if RunService:IsRunning() then
+				shell:destroy()
+				join(widget)
+				return
+			end
+			-- Not at once: a session that is still starting needs its runtime.
+			if not cleaned and os.clock() - started > 10 and not engine.busy then
+				cleaned = true
+				Session.cleanUp()
+			end
+			task.wait(0.2)
+		end
+	end)
 	plugin.Unloading:Connect(function()
+		unloaded = true
 		shell:destroy()
 		Session.cleanUp()
 	end)

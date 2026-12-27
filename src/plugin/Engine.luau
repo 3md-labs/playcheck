@@ -244,6 +244,7 @@ function Engine:_run(ids: { [string]: boolean }?)
 		if report.outcome == "passed"
 			then (if s.passed == 1 then "The test passed." else `All {s.passed} tests passed.`)
 			elseif report.outcome == "canceled" then `The run was stopped. {s.passed} passed before that.`
+			elseif #infrastructure > 0 and s.canceled > 0 then `Something went wrong and {s.canceled} of {s.total} tests did not run. See the details below.`
 			else `{bad} of {s.total} {if s.total == 1 then "test needs" else "tests need"} attention.`,
 		if report.outcome == "passed" then "good" elseif report.outcome == "canceled" then "warn" else "bad"
 	)

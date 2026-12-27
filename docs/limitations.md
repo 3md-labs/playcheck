@@ -10,6 +10,8 @@ A passing run means the conditions in your tests held, in Studio, on your comput
 - Simulated players are on your computer, so real network delay is not represented unless you set it in Studio's network simulation.
 - Client windows in the background hardly draw. PlayCheck leaves out frame and draw numbers it cannot trust, and gives clients up to 20 seconds to answer.
 
+- Every simulated player is another Studio window and needs memory. Two and three players have been tested; four to eight have not. On a 16 GB computer, close other projects first.
+
 ## Simulated input
 
 - PlayCheck simulates keys and mouse clicks. It does not simulate touch gestures, gamepads, voice or VR.

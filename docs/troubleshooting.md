@@ -16,6 +16,8 @@
 
 **Players were not ready in time.** Several clients starting on a busy computer can take a while. Close other programs, use fewer players, and run again.
 
+**The session opens but nothing happens for a minute.** Press Stop in Studio and run again, then report it with your Studio version. This was fixed for a known cause in 0.9.0.
+
 **A test passes alone but fails with others.** An earlier test left something changed. Use `t:setProperty`, `t:setAttribute`, `t:track` and `t:cleanup`, or set `isolate = true`.
 
 **The companion cannot be reached.** Start it, check that the port matches Settings, turn on HTTP requests for the experience, and paste the token again: it changes each time the companion starts.
