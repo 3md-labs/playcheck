@@ -39,13 +39,13 @@ Tests can use several players at once. Here the gate opens only while both stand
 
 This is the first public beta. It has been tested on Windows only; macOS is untested.
 
-1. Download `PlayCheck.rbxm` from the [latest release](https://github.com/3md-labs/playcheck/releases).
-2. In Studio, open **Plugins**, then **Plugins Folder**, and put the file there.
-3. Restart Studio and press **3MD PlayCheck** in the Plugins tab.
+1. Get [3MD PlayCheck on the Creator Store](https://create.roblox.com/store/asset/135088094893480/3MD-PlayCheck). It is free.
+2. In Studio, press **3MD PlayCheck** in the Plugins tab.
+3. The first time you run tests, Studio may ask whether the plugin may manage scripts. Choose **Allow**, then run them again.
 
-You can also build it yourself with `node scripts/build.mjs`.
+You can also download `PlayCheck.rbxm` from the [releases](https://github.com/3md-labs/playcheck/releases) and put it in Studio's **Plugins Folder**, or build it with `node scripts/build.mjs`. Use only one copy at a time.
 
-To try it on a finished example, download `PlayCheckDemo.rbxl` from the same release, open it in Studio and press **Run all tests**. Five of its tests fail on purpose so you can see what each problem looks like.
+To try it on a finished example, download `PlayCheckDemo.rbxl` from the [releases](https://github.com/3md-labs/playcheck/releases), open it in Studio and press **Run all tests**. Five of its tests fail on purpose so you can see what each problem looks like.
 
 ## A first test
 

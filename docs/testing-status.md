@@ -5,7 +5,7 @@ Version 0.9.1, 28 December 2026, on Windows 11 with Studio 0.751.0.7511605. **No
 ## Results
 
 - **Outside Studio:** 47 unit tests of the engine and reports passed, and 5 of the companion.
-- **In Studio:** `PlayCheck.rbxm` was installed in the Plugins folder, and `PlayCheckDemo.rbxl` was opened from the build. Its 28 tests ran in about a minute over three sessions (server, one player, two players). 22 passed. The suite "Expected problems" gave its planned 2 failures, 2 errors, 1 timeout and 1 skip, and one test was correctly marked flaky. The 0.9.0 build was run this way twice and the 0.9.1 build once, with the same result every time.
+- **In Studio:** `PlayCheck.rbxm` was installed in the Plugins folder, and `PlayCheckDemo.rbxl` was opened from the build. Its 28 tests ran in about a minute over three sessions (server, one player, two players). 22 passed. The suite "Expected problems" gave its planned 2 failures, 2 errors, 1 timeout and 1 skip, and one test was correctly marked flaky. The 0.9.0 build was run this way twice and the 0.9.1 build once from a file and once from the Creator Store, with the same result every time.
 - **One thing to know:** in one of the 0.9.0 runs, a player's window did not answer within 15 seconds when it was asked for its measurements. 3MD PlayCheck reported it and carried on. The computer had almost no free memory at that moment. It did not happen in the other run.
 - **Size:** 1,000 small tests ran in under 16 seconds.
 
@@ -38,8 +38,8 @@ Version 0.9.1, 28 December 2026, on Windows 11 with Studio 0.751.0.7511605. **No
 | Installing `PlayCheck.rbxm` in the Plugins folder | No | Yes | Also with 3MD PlayCheck Pro installed beside it |
 | Joining a session that Studio starts late | No | Yes | Also with a build that forces this case in every session |
 | The GitHub workflow | Yes | No | Unit tests, code checks and a build pass on GitHub, and the build is identical to the one tested in Studio. GitHub has no Studio, so gameplay tests do not run there. |
-| Installing from the Creator Store | No | Yes, 0.9.0 | The demo gave the same result once permission to manage scripts was given. The first run got stuck, which 0.9.1 fixes. |
-| Permission to manage scripts refused | No | Imitated | With a test build that refuses at the same two places. Not yet seen with Studio's own question. |
+| Installing from the Creator Store | No | Yes, 0.9.0 and 0.9.1 | Installing, and updating from 0.9.0. The demo gave its normal result with both. |
+| No permission to manage scripts | No | Yes | Refused in Studio, then allowed in Manage Plugins. Studio's own question has not been seen with 0.9.1, because Studio remembers the answer on this computer. |
 | Screen readers, light theme | No | No | The interface is dark only |
 
 ## Found while testing, and fixed
