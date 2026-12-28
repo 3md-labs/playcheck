@@ -4,7 +4,7 @@ local Util = require("./Util")
 
 local Config = {}
 
-Config.VERSION = "0.9.0"
+Config.VERSION = "0.9.1"
 Config.API_VERSION = 1
 Config.ICON = "rbxassetid://96228044238225" -- toolbar image
 

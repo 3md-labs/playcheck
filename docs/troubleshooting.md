@@ -22,7 +22,7 @@
 
 **The companion cannot be reached.** Start it, check that the port matches Settings, turn on HTTP requests for the experience, and paste the token again: it changes each time the companion starts.
 
-**Studio asked for permission to edit scripts.** 3MD PlayCheck needs it to add starter files and to put its runtime into a test session. Without it, tests cannot start.
+**Studio asked for permission to manage scripts.** This happens once, when the plugin comes from the Creator Store. 3MD PlayCheck needs it to add starter files and to put its runtime into a test session. Choose **Allow**, then press the button again. If you refused it before, change it in **Plugins**, **Manage Plugins**. Without it, tests cannot start.
 
 ## Questions
 
