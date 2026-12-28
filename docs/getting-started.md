@@ -8,7 +8,7 @@ Install the plugin as described in the [README](../README.md#install), open a pl
 
 ## 2. Add a starter file
 
-Open **Create** and press **Add** beside **Required objects**. 3MD PlayCheck adds one ModuleScript, `ServerStorage.PlayCheckTests.SmokeTests`, and opens it. Studio may ask whether 3MD PlayCheck may edit scripts; it needs that only to add files you ask for. Undo removes the file.
+Open **Create** and press **Add** beside **Required objects**. 3MD PlayCheck adds one ModuleScript, `ServerStorage.PlayCheckTests.SmokeTests`, and opens it. The first time, Studio may ask whether 3MD PlayCheck may manage scripts. It needs that to add files you ask for and to run tests: choose **Allow**, then press the button again. Undo removes the file.
 
 Change `Workspace.Baseplate` to something your game cannot work without.
 

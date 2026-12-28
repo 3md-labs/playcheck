@@ -24,6 +24,9 @@ function Engine:_begin(running: any): boolean
 		return false
 	end
 	local ready, reason = Session.available()
+	if ready then
+		ready, reason = Session.mayAddScripts()
+	end
 	if not ready then
 		self.store:notify(reason, "warn")
 		return false

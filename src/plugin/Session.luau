@@ -6,11 +6,14 @@
 local CollectionService = game:GetService("CollectionService")
 local RunService = game:GetService("RunService")
 local ServerScriptService = game:GetService("ServerScriptService")
+local ServerStorage = game:GetService("ServerStorage")
 local StudioTestService = game:GetService("StudioTestService")
 
 local Session = {}
 
 Session.RUNTIME_NAME = "PlayCheckRuntime"
+Session.PERMISSION =
+	"3MD PlayCheck needs permission to manage scripts. Choose Allow in Studio's window, then try again. If no window opened, allow it in Plugins > Manage Plugins."
 local TEMPORARY_TAG = "PlayCheckTemporary"
 
 local function asScript(module: ModuleScript, name: string, context: Enum.RunContext): Script
@@ -68,6 +71,27 @@ function Session.inject(root: Instance, addons: { Instance }?): Folder
 	local folder = Session.buildRuntime(root, addons)
 	Session.start(folder)
 	return folder
+end
+
+-- A plugin from the Creator Store may add scripts only after the user agrees.
+-- Studio refuses the first attempt while it asks, so this tries it with an empty
+-- script in the open place, before a session starts, and removes it at once.
+local allowed = false
+function Session.mayAddScripts(): (boolean, string?)
+	if allowed then return true, nil end
+	local probe = Instance.new("Script")
+	probe.Name = "PlayCheckPermission"
+	probe.Enabled = false
+	allowed = pcall(function() probe.Parent = ServerStorage end)
+	pcall(probe.Destroy, probe)
+	if allowed then return true, nil end
+	return false, Session.PERMISSION
+end
+
+-- Ends a session whose tests could not start, so that it does not stay open.
+function Session.fail(args: any, message: string)
+	local result = { playcheck = 1, sessionId = args.sessionId, tests = {}, infrastructure = { { message = message } } }
+	pcall(StudioTestService.EndTest, StudioTestService, result)
 end
 
 -- Removes anything a crashed multiplayer launch might have left behind.

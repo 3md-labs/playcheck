@@ -54,7 +54,11 @@ function App.start(plugin: Plugin, root: Instance, features: any)
 		local session = Session.current()
 		-- When two editions are installed, only the one that started the session joins it.
 		if session and (session.edition or "PlayCheck") == (features.id or "PlayCheck") then
-			local runtime = Session.inject(root, addons)
+			local ok, runtime = pcall(Session.inject, root, addons)
+			if not ok then
+				Session.fail(session, `The tests could not be added to the session: {tostring(runtime)}. {Session.PERMISSION}`)
+				return
+			end
 			if existing then existing.Enabled = true end
 			Running.show(existing or window(plugin, features, true), runtime, session)
 		elseif existing then
@@ -107,6 +111,11 @@ function App.start(plugin: Plugin, root: Instance, features: any)
 		if not Project.select(path) then store:notify(`{path} is not in the open place. It may only exist while the game runs.`, "warn") end
 	end
 	function context.addTemplate(id: string)
+		local allowed, reason = Session.mayAddScripts()
+		if not allowed then
+			store:notify(reason, "warn")
+			return
+		end
 		for _, template in Templates.list do
 			if template.id == id then
 				local ok, result = Project.addModule(template.folder, template.file, template.source)

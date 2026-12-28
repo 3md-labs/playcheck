@@ -1,12 +1,12 @@
 # What has been tested
 
-Version 0.9.0, 28 December 2026, on Windows 11 with Studio 0.751.0.7511605. **Nothing has been tested on macOS.** Only one developer computer has been used so far.
+Version 0.9.1, 28 December 2026, on Windows 11 with Studio 0.751.0.7511605. **Nothing has been tested on macOS.** Only one developer computer has been used so far.
 
 ## Results
 
 - **Outside Studio:** 47 unit tests of the engine and reports passed, and 5 of the companion.
-- **In Studio:** `PlayCheck.rbxm` was installed in the Plugins folder, and `PlayCheckDemo.rbxl` was opened from the build. Its 28 tests ran in about a minute over three sessions (server, one player, two players). 22 passed. The suite "Expected problems" gave its planned 2 failures, 2 errors, 1 timeout and 1 skip, and one test was correctly marked flaky. The final build was run this way twice, with the same result both times.
-- **One thing to know:** in one of those two runs, a player's window did not answer within 15 seconds when it was asked for its measurements. 3MD PlayCheck reported it and carried on. The computer had almost no free memory at that moment. It did not happen in the other run.
+- **In Studio:** `PlayCheck.rbxm` was installed in the Plugins folder, and `PlayCheckDemo.rbxl` was opened from the build. Its 28 tests ran in about a minute over three sessions (server, one player, two players). 22 passed. The suite "Expected problems" gave its planned 2 failures, 2 errors, 1 timeout and 1 skip, and one test was correctly marked flaky. The 0.9.0 build was run this way twice and the 0.9.1 build once, with the same result every time.
+- **One thing to know:** in one of the 0.9.0 runs, a player's window did not answer within 15 seconds when it was asked for its measurements. 3MD PlayCheck reported it and carried on. The computer had almost no free memory at that moment. It did not happen in the other run.
 - **Size:** 1,000 small tests ran in under 16 seconds.
 
 ## By feature
@@ -38,11 +38,13 @@ Version 0.9.0, 28 December 2026, on Windows 11 with Studio 0.751.0.7511605. **No
 | Installing `PlayCheck.rbxm` in the Plugins folder | No | Yes | Also with 3MD PlayCheck Pro installed beside it |
 | Joining a session that Studio starts late | No | Yes | Also with a build that forces this case in every session |
 | The GitHub workflow | Yes | No | Unit tests, code checks and a build pass on GitHub, and the build is identical to the one tested in Studio. GitHub has no Studio, so gameplay tests do not run there. |
-| Installing from the Creator Store | No | **No** | Not published yet |
+| Installing from the Creator Store | No | Yes, 0.9.0 | The demo gave the same result once permission to manage scripts was given. The first run got stuck, which 0.9.1 fixes. |
+| Permission to manage scripts refused | No | Imitated | With a test build that refuses at the same two places. Not yet seen with Studio's own question. |
 | Screen readers, light theme | No | No | The interface is dark only |
 
-## Found while testing 0.9.0, and fixed
+## Found while testing, and fixed
 
+- **Fixed in 0.9.1:** a copy from the Creator Store needs permission to manage scripts. Studio asked for it after the session had started, and the session then stayed open without running tests.
 - The built demo place had every part at the same spot, so 8 more tests failed. The build now refuses such a file.
 - Studio sometimes loads plugins before a session counts as running. 3MD PlayCheck then never started its tests, and the session stayed open.
 - The companion could not be reached: Studio blocks `127.0.0.1` but allows `localhost`.
