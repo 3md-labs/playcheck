@@ -5,7 +5,7 @@ Plans, not promises. Order depends on what people report.
 ## Before 1.0
 
 - Checked on macOS, and in more real games.
-- Fixes from the preview.
+- Fixes from the beta.
 - A frozen test API.
 
 ## Next

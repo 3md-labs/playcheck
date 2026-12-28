@@ -37,6 +37,7 @@ Version 0.9.0, 28 December 2026, on Windows 11 with Studio 0.751.0.7511605. **No
 | Companion | Yes | Yes | JSON, Markdown and HTML sent from Studio and saved. A missing token was refused. |
 | Installing `PlayCheck.rbxm` in the Plugins folder | No | Yes | Also with 3MD PlayCheck Pro installed beside it |
 | Joining a session that Studio starts late | No | Yes | Also with a build that forces this case in every session |
+| The GitHub workflow | Yes | No | Unit tests, code checks and a build pass on GitHub, and the build is identical to the one tested in Studio. GitHub has no Studio, so gameplay tests do not run there. |
 | Installing from the Creator Store | No | **No** | Not published yet |
 | Screen readers, light theme | No | No | The interface is dark only |
 
