@@ -11,7 +11,7 @@ local function welcome(context: any): { any }
 	return {
 		Kit.text("Test your game without playing it by hand", { size = 24, font = Theme.bold, wrap = true }),
 		Kit.dim(
-			"PlayCheck starts Studio playtests, checks the things you tell it to, and keeps a history so you notice when something breaks.",
+			"3MD PlayCheck starts Studio playtests, checks the things you tell it to, and keeps a history so you notice when something breaks.",
 			{ size = 16, wrap = true }
 		),
 		step(
@@ -31,7 +31,7 @@ local function welcome(context: any): { any }
 		),
 		step(
 			3,
-			"Know what PlayCheck does",
+			"Know what 3MD PlayCheck does",
 			"It reads its own test folders, starts playtests, and saves history on this computer. It sends nothing anywhere. If your game saves data in Studio, your own scripts still do so during a playtest, so use a test place or a mock store.",
 			Kit.button("Got it", function() context.store:setWelcomed() end)
 		),

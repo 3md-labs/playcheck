@@ -1,4 +1,4 @@
--- Tells PlayCheck how to read this game. Tests and scenarios then use the same
+-- Tells 3MD PlayCheck how to read this game. Tests and scenarios then use the same
 -- words for objectives and scenes, whatever the game's own code looks like.
 local Setup = require("./Support/Setup")
 

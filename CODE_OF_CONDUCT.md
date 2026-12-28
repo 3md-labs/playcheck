@@ -19,4 +19,4 @@ Many Roblox developers are young or new to programming. We want this to be a pla
 
 **If something goes wrong**, use GitHub's report feature, or the private reporting form described in [SECURITY.md](SECURITY.md). Maintainers will read it, keep your identity private, and respond. They may edit or remove content, warn someone, or remove them from the project.
 
-This applies in the repository and anywhere someone is representing PlayCheck. Roblox's and GitHub's own rules apply as well.
+This applies in the repository and anywhere someone is representing 3MD PlayCheck. Roblox's and GitHub's own rules apply as well.

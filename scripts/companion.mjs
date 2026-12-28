@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Optional PlayCheck companion: receives reports from Studio and writes them to
+// Optional 3MD PlayCheck companion: receives reports from Studio and writes them to
 // a folder, with the current Git commit. It listens on this computer only and
 // accepts a report only with the token it prints at start.
 //
@@ -70,6 +70,6 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const port = Number(option('port', 34873))
   const token = option('token', randomBytes(6).toString('hex'))
   createServer({ out, token }).listen(port, '127.0.0.1', () => {
-    console.log(`PlayCheck companion is listening on 127.0.0.1:${port}\nReports go to ${out}\nCompanion token: ${token}\nPress Ctrl+C to stop.`)
+    console.log(`3MD PlayCheck companion is listening on 127.0.0.1:${port}\nReports go to ${out}\nCompanion token: ${token}\nPress Ctrl+C to stop.`)
   })
 }

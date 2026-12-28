@@ -14,7 +14,7 @@ return {
 		local catalog = store.catalog
 		if not catalog then
 			return {
-				Kit.empty("Look for tests", "PlayCheck starts a short Run session to load your test files, then lists them here.", {
+				Kit.empty("Look for tests", "3MD PlayCheck starts a short Run session to load your test files, then lists them here.", {
 					Kit.button("Scan for tests", function() context.scan() end, { style = "primary", disabled = busy }),
 					Kit.button("Add a test", function() context.go("Create") end),
 				}),

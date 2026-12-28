@@ -35,5 +35,5 @@ jobs:
       - run: node scripts/build.mjs
       - uses: actions/upload-artifact@v7
         with:
-          name: PlayCheck
+          name: 3MD PlayCheck
           path: build/

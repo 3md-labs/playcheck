@@ -35,11 +35,11 @@ function Exporter.saveInPlace(report: any, format: string): (boolean, any)
 	return Project.addModule(
 		Project.REPORTS,
 		name,
-		`-- PlayCheck report. The text between the brackets is the {string.upper(format)} file.\nreturn [{level}[\n{text}]{level}]\n`
+		`-- 3MD PlayCheck report. The text between the brackets is the {string.upper(format)} file.\nreturn [{level}[\n{text}]{level}]\n`
 	)
 end
 
--- Sends the report to the optional PlayCheck companion on this computer. It
+-- Sends the report to the optional 3MD PlayCheck companion on this computer. It
 -- only ever contacts localhost. Studio refuses the same address written as numbers.
 function Exporter.sendToCompanion(report: any, format: string, port: number, token: string): (boolean, string)
 	local ok, response = pcall(HttpService.RequestAsync, HttpService, {

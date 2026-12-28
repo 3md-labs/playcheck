@@ -1,6 +1,6 @@
 # Architecture
 
-PlayCheck is one Studio plugin with no server and no required companion.
+3MD PlayCheck is one Studio plugin with no server and no required companion.
 
 ```
 Open place (edit mode)                    Test session (Run, Play or multiplayer)
@@ -55,7 +55,7 @@ Open place (edit mode)                    Test session (Run, Play or multiplayer
 
 ## Editions
 
-`plugin/App.start(plugin, root, options)` is the only seam. An edition may add pages and add runtime modules ("addons"). PlayCheck Pro is a separate, private repository that builds on this one through that seam. Nothing here checks for a licence or refers to Pro code. If both editions are installed, only the one that started a session takes part in it.
+`plugin/App.start(plugin, root, options)` is the only seam. An edition may add pages and add runtime modules ("addons"). 3MD PlayCheck Pro is a separate, private repository that builds on this one through that seam. Nothing here checks for a licence or refers to Pro code. If both editions are installed, only the one that started a session takes part in it.
 
 ## Adding things
 

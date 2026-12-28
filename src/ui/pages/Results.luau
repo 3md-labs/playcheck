@@ -111,7 +111,7 @@ return {
 			end, { placeholder = "Filter this list, then press Enter", name = "Filter" }),
 		} :: { any }
 		for _, item in report.infrastructure do
-			table.insert(out, Kit.card({ Kit.tag("PlayCheck or Studio problem", Theme.warn), Kit.text(item.message, { wrap = true, copy = true }) }))
+			table.insert(out, Kit.card({ Kit.tag("3MD PlayCheck or Studio problem", Theme.warn), Kit.text(item.message, { wrap = true, copy = true }) }))
 		end
 		local search = string.lower(ui.resultSearch or "")
 		local shown = 0

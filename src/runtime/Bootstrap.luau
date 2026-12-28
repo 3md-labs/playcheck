@@ -1,4 +1,4 @@
--- Entry point inside a test session. PlayCheck turns this source into a Script
+-- Entry point inside a test session. 3MD PlayCheck turns this source into a Script
 -- when it injects the runtime. It does nothing in any other kind of session.
 local RunService = game:GetService("RunService")
 local StudioTestService = game:GetService("StudioTestService")
@@ -51,5 +51,5 @@ local loaded, problem = xpcall(function()
 	finish(server.run(args, script.Parent))
 end, function(err) return `{tostring(err)}\n{debug.traceback(nil, 2)}` end)
 if not loaded then
-	finish({ playcheck = 1, sessionId = args.sessionId, tests = {}, infrastructure = { { message = `The PlayCheck runtime stopped: {problem}` } } })
+	finish({ playcheck = 1, sessionId = args.sessionId, tests = {}, infrastructure = { { message = `The 3MD PlayCheck runtime stopped: {problem}` } } })
 end

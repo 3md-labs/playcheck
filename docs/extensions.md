@@ -50,8 +50,8 @@ After this, tests can call `t.check.darkerThan(2)` and scenarios can use `{ "act
 
 ## Safety
 
-An extension is code. PlayCheck runs it only inside test sessions and never downloads one, but it can do anything a server script can do in that session. Read an extension before adding it, as you would any free model.
+An extension is code. 3MD PlayCheck runs it only inside test sessions and never downloads one, but it can do anything a server script can do in that session. Read an extension before adding it, as you would any free model.
 
 ## Sharing one
 
-Publish the source on GitHub with a licence, an example test, and the PlayCheck version you tested. To have it listed in this repository, open a pull request that adds it to `docs/community-extensions.md`.
+Publish the source on GitHub with a licence, an example test, and the 3MD PlayCheck version you tested. To have it listed in this repository, open a pull request that adds it to `docs/community-extensions.md`.

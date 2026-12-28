@@ -11,7 +11,7 @@ Templates.list = {
 		title = "Required objects",
 		summary = "Checks that important objects exist. Fast, and needs no player.",
 		source = code([[
--- PlayCheck runs this file only inside test sessions, never in your live game.
+-- 3MD PlayCheck runs this file only inside test sessions, never in your live game.
 return function(pc)
 	pc.suite("Smoke", { mode = "server", tags = { "smoke" } }, function(suite)
 		suite:test("the map has a spawn point", function(t)
@@ -78,7 +78,7 @@ end
 		folder = "PlayCheckTests",
 		file = "Adapters",
 		title = "Objectives, story and inventory",
-		summary = "Tells PlayCheck how to read your game, so tests and scenarios can check objectives, scenes and items.",
+		summary = "Tells 3MD PlayCheck how to read your game, so tests and scenarios can check objectives, scenes and items.",
 		source = code([[
 -- Replace the example values with calls into your own modules.
 return function(pc)
@@ -139,7 +139,7 @@ end
 		folder = "PlayCheckTests",
 		file = "FirstScenario",
 		title = "Scenario without code",
-		summary = "A list of steps PlayCheck follows. The same format works as a .json file with Rojo.",
+		summary = "A list of steps 3MD PlayCheck follows. The same format works as a .json file with Rojo.",
 		source = code([[
 return {
 	playcheckScenario = 1,

@@ -12,7 +12,7 @@ Paths, targets and players appear throughout:
 |---|---|
 | `pc.suite(name, options?, define)` | Groups tests. Options are defaults for its tests. |
 | `pc.scenario(scenario)` | Adds one scenario. |
-| `pc.adapter(name, functions)` | Tells PlayCheck how to read your game: `objectives`, `story`, `inventory`, or a name of your own. |
+| `pc.adapter(name, functions)` | Tells 3MD PlayCheck how to read your game: `objectives`, `story`, `inventory`, or a name of your own. |
 | `pc.checkpoint(id, setup)` | Prepares the game so a test can start in the middle. |
 | `pc.assertion(name, definition)` | Adds a check. See [extensions](../extensions.md). |
 | `pc.action(name, definition)` | Adds a scenario step. |

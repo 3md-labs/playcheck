@@ -1,4 +1,4 @@
--- Launches Studio test sessions and puts the PlayCheck runtime inside them.
+-- Launches Studio test sessions and puts the 3MD PlayCheck runtime inside them.
 -- In Run and Play sessions the copy of the plugin inside the session adds the
 -- runtime, so the open place is never edited. Multiplayer sessions run in
 -- separate Studio processes, so the runtime is added to the open place for the
@@ -55,7 +55,7 @@ function Session.start(folder: Folder)
 	folder.Parent = ServerScriptService
 end
 
--- The arguments of the PlayCheck session this code is running in, if any.
+-- The arguments of the 3MD PlayCheck session this code is running in, if any.
 function Session.current(): any
 	if not RunService:IsRunning() or not RunService:IsServer() then return nil end
 	local ok, args = pcall(StudioTestService.GetTestArgs, StudioTestService)
@@ -118,7 +118,7 @@ function Session.launch(root: Instance, args: any, addons: { Instance }?): (any,
 	elseif result == nil then
 		return nil, nil
 	elseif type(result) ~= "table" or result.playcheck ~= 1 or result.sessionId ~= args.sessionId then
-		return nil, "The session was ended by something other than PlayCheck, so its results are unknown."
+		return nil, "The session was ended by something other than 3MD PlayCheck, so its results are unknown."
 	end
 	return result, nil
 end

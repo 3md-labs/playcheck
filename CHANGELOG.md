@@ -2,9 +2,9 @@
 
 This project uses [semantic versioning](https://semver.org). Before 1.0, minor versions may change the test API.
 
-## 0.9.0 (unreleased)
+## 0.9.0 (28 December 2026)
 
-First public beta, for Windows. Release candidate 1 was built on 27 December 2026.
+First public beta, tested on Windows.
 
 - Server, one-player and multiplayer test sessions, started and ended automatically.
 - Suites, tests, categories, hooks, retries, flaky detection, timeouts, isolation and cancelling.

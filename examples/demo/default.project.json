@@ -1,10 +1,11 @@
 {
-  "name": "PlayCheck Demo",
+  "name": "3MD PlayCheck Demo",
   "emitLegacyScripts": false,
   "tree": {
     "$className": "DataModel",
     "Workspace": { "$properties": { "StreamingEnabled": false }, "Demo": { "$path": "world/Demo.model.json" } },
-    "Lighting": { "$properties": { "ClockTime": 17.5, "Brightness": 2, "Technology": "ShadowMap" } },
+    "Lighting": { "$properties": { "ClockTime": 17.6, "GeographicLatitude": 30, "Brightness": 2.4, "Technology": "ShadowMap", "Ambient": [0.42, 0.4, 0.47], "OutdoorAmbient": [0.62, 0.58, 0.62], "ColorShift_Top": [0.35, 0.18, 0.05] } },
+    "StarterPlayer": { "$properties": { "LoadCharacterAppearance": false } },
     "ReplicatedStorage": { "DemoClient": { "$path": "client/DemoClient.client.luau" }, "DemoRemotes": { "$className": "Folder", "ShowObjective": { "$className": "RemoteEvent" }, "PressStart": { "$className": "RemoteEvent" } } },
     "ServerScriptService": { "Game": { "$path": "server" } },
     "ServerStorage": {

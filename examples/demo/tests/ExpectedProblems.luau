@@ -1,4 +1,4 @@
--- These tests go wrong on purpose, so you can see how PlayCheck reports each
+-- These tests go wrong on purpose, so you can see how 3MD PlayCheck reports each
 -- kind of problem. Everything in this file is SUPPOSED to be reported.
 return function(pc)
 	pc.suite("Expected problems", { mode = "server", tags = { "expected-problem" } }, function(suite)

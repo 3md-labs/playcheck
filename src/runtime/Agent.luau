@@ -1,4 +1,4 @@
--- Runs on each simulated player's client during a PlayCheck session. It is
+-- Runs on each simulated player's client during a 3MD PlayCheck session. It is
 -- created by the server runtime and never exists in the saved place.
 local GuiService = game:GetService("GuiService")
 local Players = game:GetService("Players")

@@ -1,4 +1,4 @@
--- The window shown while a PlayCheck session is running.
+-- The window shown while a 3MD PlayCheck session is running.
 local HttpService = game:GetService("HttpService")
 
 local Kit = require("./Kit")

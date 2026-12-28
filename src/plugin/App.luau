@@ -40,7 +40,7 @@ local function window(plugin: Plugin, features: any, open: boolean): any
 	local id = features.id or "PlayCheck"
 	local widget = plugin:CreateDockWidgetPluginGuiAsync(id, DockWidgetPluginGuiInfo.new(Enum.InitialDockState.Float, open, open, 860, 640, 320, 300)) :: any
 	widget.Name = id
-	widget.Title = features.name or "PlayCheck"
+	widget.Title = features.name or "3MD PlayCheck"
 	widget.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 	if open then widget.Enabled = true end
 	return widget
@@ -49,7 +49,7 @@ end
 -- features: { id?, name?, addons?, pages?(App) -> pages, ready?(context) }
 function App.start(plugin: Plugin, root: Instance, features: any)
 	local addons = features.addons or {}
-	-- Joins the PlayCheck session this copy of the plugin is running in, if any.
+	-- Joins the 3MD PlayCheck session this copy of the plugin is running in, if any.
 	local function join(existing: any)
 		local session = Session.current()
 		-- When two editions are installed, only the one that started the session joins it.
@@ -70,7 +70,7 @@ function App.start(plugin: Plugin, root: Instance, features: any)
 	local engine = Engine.new(root, store, addons)
 	engine.edition = features.id or "PlayCheck"
 	local context: any =
-		{ plugin = plugin, store = store, engine = engine, ui = {}, name = features.name or "PlayCheck", when = when, number = thousands, wide = true }
+		{ plugin = plugin, store = store, engine = engine, ui = {}, name = features.name or "3MD PlayCheck", when = when, number = thousands, wide = true }
 
 	function context.go(page: string)
 		store.page = page
@@ -122,16 +122,16 @@ function App.start(plugin: Plugin, root: Instance, features: any)
 
 	App.store, App.engine, App.context = store, engine, context
 	local widget = window(plugin, features, false)
-	local toolbar = plugin:CreateToolbar(features.name or "PlayCheck")
-	local button = toolbar:CreateButton(features.id or "PlayCheck", "Run automated tests for this game", Config.ICON, features.name or "PlayCheck")
+	local toolbar = plugin:CreateToolbar(features.name or "3MD PlayCheck")
+	local button = toolbar:CreateButton(features.id or "PlayCheck", "Run automated tests for this game", Config.ICON, features.name or "3MD PlayCheck")
 	button.ClickableWhenViewportHidden = true
 	button:SetActive(widget.Enabled)
 	button.Click:Connect(function() widget.Enabled = not widget.Enabled end)
 	widget:GetPropertyChangedSignal("Enabled"):Connect(function() button:SetActive(widget.Enabled) end)
 	local run = plugin:CreatePluginAction(
 		`{features.id or "PlayCheck"}_RunAll`,
-		`{features.name or "PlayCheck"}: run all tests`,
-		"Runs every PlayCheck test in this place",
+		`{features.name or "3MD PlayCheck"}: run all tests`,
+		"Runs every 3MD PlayCheck test in this place",
 		"",
 		true
 	)

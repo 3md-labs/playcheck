@@ -10,7 +10,7 @@ Report.SCHEMA = 1
 
 Report.LIMITATIONS = {
 	"Performance numbers come from Roblox Studio on this computer. They do not represent phones, consoles or live servers.",
-	"PlayCheck verifies the conditions written in the tests. It does not judge visuals, writing, sound or fun.",
+	"3MD PlayCheck verifies the conditions written in the tests. It does not judge visuals, writing, sound or fun.",
 }
 
 function Report.summarize(tests: { any }): any
@@ -87,11 +87,11 @@ end
 -- Checks a report that came from outside (an import). Returns a problem or nil.
 function Report.validate(report: any): string?
 	if type(report) ~= "table" then
-		return "This is not a PlayCheck report."
+		return "This is not a 3MD PlayCheck report."
 	elseif type(report.schema) ~= "number" or type(report.tests) ~= "table" or type(report.summary) ~= "table" then
-		return "This is not a PlayCheck report."
+		return "This is not a 3MD PlayCheck report."
 	elseif report.schema > Report.SCHEMA then
-		return `This report uses format {report.schema}. This version of PlayCheck reads up to format {Report.SCHEMA}.`
+		return `This report uses format {report.schema}. This version of 3MD PlayCheck reads up to format {Report.SCHEMA}.`
 	elseif type(report.runId) ~= "string" then
 		return "The report has no run ID."
 	end

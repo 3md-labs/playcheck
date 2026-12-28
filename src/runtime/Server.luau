@@ -1,4 +1,4 @@
--- Runs one PlayCheck session on the server and returns its results.
+-- Runs one 3MD PlayCheck session on the server and returns its results.
 local CollectionService = game:GetService("CollectionService")
 local HttpService = game:GetService("HttpService")
 local Players = game:GetService("Players")
@@ -299,7 +299,7 @@ function Server.run(args: any, folder: Folder): any
 				label = "Time until the client was ready",
 				value = math.round(bridge.load[player.Name] * 100) / 100,
 				unit = "s",
-				source = "Server clock, from joining to PlayCheck's client script starting",
+				source = "Server clock, from joining to 3MD PlayCheck's client script starting",
 				basis = "measured",
 				context = `client {player.Name}`,
 			})

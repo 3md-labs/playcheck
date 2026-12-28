@@ -29,7 +29,7 @@ end
 | `play` | A server and one player. The default. | Interaction, health, objectives, on-screen buttons |
 | `multiplayer` | A server and 2 to 8 players in separate windows. Slowest. More than 3 is untested. | Anything between players, and players leaving |
 
-PlayCheck groups tests by mode and player count so that it starts as few sessions as possible. Tests in the same session share the world, so each test should put back what it changes. `t:setProperty`, `t:setAttribute`, `t:track` and `t:cleanup` do that for you. If a test cannot clean up after itself, give it `isolate = true` for a session of its own.
+3MD PlayCheck groups tests by mode and player count so that it starts as few sessions as possible. Tests in the same session share the world, so each test should put back what it changes. `t:setProperty`, `t:setAttribute`, `t:track` and `t:cleanup` do that for you. If a test cannot clean up after itself, give it `isolate = true` for a session of its own.
 
 ## Checks
 
@@ -80,9 +80,9 @@ end
 
 A mouse click or key press goes through Studio's virtual input, so your own input code receives it. Moving and teleporting are done by the server and do not test your controls.
 
-## Teaching PlayCheck about your game
+## Teaching 3MD PlayCheck about your game
 
-PlayCheck cannot know what an objective is in your game. An adapter tells it, once.
+3MD PlayCheck cannot know what an objective is in your game. An adapter tells it, once.
 
 ```luau
 return function(pc)
@@ -144,7 +144,7 @@ A scenario is data, so it can be reviewed, compared and edited without reading c
 
 - `target` is a path such as `Workspace.Door.Prompt`. Use `/` instead of `.` if a name contains a dot. `$player`, `$character` and `$gui` stand for the player's objects.
 - `mode` is `play` unless you set it.
-- Any step may carry a `note`, which PlayCheck ignores.
+- Any step may carry a `note`, which 3MD PlayCheck ignores.
 
 ## Good habits
 

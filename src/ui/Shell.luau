@@ -162,7 +162,7 @@ function Shell:render()
 	local content = {}
 	local ok, problem = pcall(function() content = page.render(self.context) end)
 	if not ok then
-		warn(`PlayCheck could not draw the {page.label} page: {problem}`)
+		warn(`3MD PlayCheck could not draw the {page.label} page: {problem}`)
 		content = { Kit.empty("This page could not be drawn", `{problem}\n\nYour tests and history are safe. Please report this with the text above.`) }
 	end
 	local body = Kit.new("ScrollingFrame", {

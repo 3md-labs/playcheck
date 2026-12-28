@@ -25,14 +25,14 @@ function Markdown.render(report: any): string
 	local out: { string } = {}
 	local function add(text: string) table.insert(out, text) end
 	local summary = report.summary
-	add(`# PlayCheck report: {OUTCOMES[report.outcome] or report.outcome}`)
+	add(`# 3MD PlayCheck report: {OUTCOMES[report.outcome] or report.outcome}`)
 	add("")
 	add(`- Project: {line(if report.project then report.project.name else "Unknown")}`)
 	if report.label ~= "" then add(`- Version: {line(report.label)}`) end
 	if report.git and report.git.commit then add(`- Commit: {line(report.git.commit)}{if report.git.branch then ` ({line(report.git.branch)})` else ""}`) end
 	add(`- Run: {report.runId}`)
 	add(`- Started: {report.startedAt or "unknown"}, finished: {report.finishedAt or "unknown"} ({Util.formatDuration(report.duration)})`)
-	add(`- Tool: PlayCheck {if report.tool then report.tool.version else "?"}`)
+	add(`- Tool: 3MD PlayCheck {if report.tool then report.tool.version else "?"}`)
 	add("")
 	add("| Total | Passed | Failed | Errored | Timed out | Skipped | Canceled | Flaky |")
 	add("|---|---|---|---|---|---|---|---|")
@@ -41,7 +41,7 @@ function Markdown.render(report: any): string
 	)
 	add("")
 	if #report.infrastructure > 0 then
-		add("## PlayCheck or Studio problems")
+		add("## 3MD PlayCheck or Studio problems")
 		add("")
 		add("These are problems running the tests, not findings about the game.")
 		add("")
@@ -125,7 +125,7 @@ function Markdown.render(report: any): string
 end
 
 function Markdown.renderComparison(comparison: any): string
-	local out: { string } = { "# PlayCheck comparison", "" }
+	local out: { string } = { "# 3MD PlayCheck comparison", "" }
 	local function name(run: any): string return if run.label and run.label ~= "" then `{line(run.label)} ({run.startedAt})` else tostring(run.startedAt) end
 	table.insert(out, `Before: {name(comparison.before)}  `)
 	table.insert(out, `After: {name(comparison.after)}`)

@@ -6,7 +6,7 @@ Use **Report a vulnerability** on this repository's **Security** tab, which is p
 
 We will confirm that we received it, tell you what we decide, and credit you if you wish. Only the latest release receives fixes.
 
-## What PlayCheck promises
+## What 3MD PlayCheck promises
 
 - It never downloads or runs code from the internet.
 - It makes no network request except to `localhost`, and only when you press **Send to companion**.

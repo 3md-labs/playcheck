@@ -47,7 +47,7 @@ return {
 			table.insert(actions, name)
 		end
 		table.sort(actions)
-		names("Adapters", catalog.adapters or {}, "None. Adapters tell PlayCheck how to read your objectives, story and inventory.")
+		names("Adapters", catalog.adapters or {}, "None. Adapters tell 3MD PlayCheck how to read your objectives, story and inventory.")
 		names("Checkpoints", catalog.checkpoints or {}, "None. A checkpoint lets a test start in the middle of the game.")
 		names("Extra scenario steps", actions, "None.")
 		return out

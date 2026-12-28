@@ -28,7 +28,7 @@ Status.KINDS = {
 	runtime = "Game script error",
 	timeout = "Time limit reached",
 	configuration = "Configuration problem",
-	infrastructure = "PlayCheck or Studio problem",
+	infrastructure = "3MD PlayCheck or Studio problem",
 	cleanup = "Cleanup failed",
 } :: { [string]: string }
 

@@ -17,7 +17,7 @@ Map a folder in your project file, and keep tests beside your source.
 }
 ```
 
-Rojo turns a `.json` file in that folder into a ModuleScript that returns its contents, so a scenario saved as `HideAndSeek.json` runs as it is. PlayCheck notices changed files and scans again before the next run.
+Rojo turns a `.json` file in that folder into a ModuleScript that returns its contents, so a scenario saved as `HideAndSeek.json` runs as it is. 3MD PlayCheck notices changed files and scans again before the next run.
 
 ## Git
 
@@ -39,17 +39,17 @@ It prints a token. Paste that into the **Companion token** box, turn on HTTP req
 
 ## Continuous integration
 
-PlayCheck runs inside Roblox Studio, and GitHub's hosted runners do not have Studio. So CI can check formatting, linting, syntax, module logic that does not use Roblox objects, and that the place builds. It cannot run gameplay tests. Do not let a green build suggest otherwise; run PlayCheck in Studio before you release.
+3MD PlayCheck runs inside Roblox Studio, and GitHub's hosted runners do not have Studio. So CI can check formatting, linting, syntax, module logic that does not use Roblox objects, and that the place builds. It cannot run gameplay tests. Do not let a green build suggest otherwise; run 3MD PlayCheck in Studio before you release.
 
 This repository's own [workflow](../.github/workflows/checks.yml) is a working example.
 
 ## AI coding tools
 
-PlayCheck has no AI in it and needs none. Its reports are easy for an assistant to use, if you choose to give it one:
+3MD PlayCheck has no AI in it and needs none. Its reports are easy for an assistant to use, if you choose to give it one:
 
 - Export the JSON report. Each failure has `expected`, `actual`, `subject`, `source` and `trace`.
 - Read it before you share it. Reports contain file paths, object names and error messages from your game.
 - Point the assistant at [writing tests](writing-tests.md) and the [generated reference](reference/generated.md).
 - Review its changes and run the tests again yourself.
 
-Roblox's own Assistant and Studio MCP server can explore a game and drive a playtest. PlayCheck adds the part that should be the same every time: saved tests, history and comparison.
+Roblox's own Assistant and Studio MCP server can explore a game and drive a playtest. 3MD PlayCheck adds the part that should be the same every time: saved tests, history and comparison.

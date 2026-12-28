@@ -1,8 +1,8 @@
 # Free and Pro
 
-PlayCheck is free, open source under the MIT licence, and will stay that way. There are no limits on tests, runs, players, history size or exports beyond what Studio allows, and no feature will be moved out of it into Pro.
+3MD PlayCheck is free, open source under the MIT licence, and will stay that way. There are no limits on tests, runs, players, history size or exports beyond what Studio allows, and no feature will be moved out of it into Pro.
 
-PlayCheck Pro is a separate plugin for people who want to work faster or without code. It is **not on sale yet**, and its price has not been decided.
+3MD PlayCheck Pro is a separate plugin for people who want to work faster or without code. It is **not on sale yet**, and its price has not been decided.
 
 | | Free | Pro |
 |---|---|---|
@@ -27,4 +27,4 @@ Everything Pro saves is in the open format that the free edition runs. If you st
 
 ## Versions
 
-PlayCheck uses [semantic versioning](https://semver.org). Before 1.0, a minor version may change the test API, and the changelog will say so. The scenario format, report format and extension API each have their own number, so a tool can tell what it is reading.
+3MD PlayCheck uses [semantic versioning](https://semver.org). Before 1.0, a minor version may change the test API, and the changelog will say so. The scenario format, report format and extension API each have their own number, so a tool can tell what it is reading.

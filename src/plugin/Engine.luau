@@ -20,7 +20,7 @@ local function newId(): string return string.sub(HttpService:GenerateGUID(false)
 
 function Engine:_begin(running: any): boolean
 	if self.busy then
-		self.store:notify("PlayCheck is already busy.", "warn")
+		self.store:notify("3MD PlayCheck is already busy.", "warn")
 		return false
 	end
 	local ready, reason = Session.available()
@@ -102,7 +102,7 @@ function Engine:run(ids: { [string]: boolean }?)
 	if not self:_begin({ text = "Preparing" }) then return end
 	local ok, problem = pcall(self._run, self, ids)
 	self:_end()
-	if not ok then self.store:notify(`PlayCheck hit a problem: {tostring(problem)}`, "bad") end
+	if not ok then self.store:notify(`3MD PlayCheck hit a problem: {tostring(problem)}`, "bad") end
 end
 
 function Engine:_run(ids: { [string]: boolean }?)

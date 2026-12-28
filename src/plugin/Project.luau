@@ -1,4 +1,4 @@
--- Everything PlayCheck reads from, or adds to, the open place in edit mode.
+-- Everything 3MD PlayCheck reads from, or adds to, the open place in edit mode.
 local ChangeHistoryService = game:GetService("ChangeHistoryService")
 local CollectionService = game:GetService("CollectionService")
 local ScriptEditorService = game:GetService("ScriptEditorService")
@@ -17,7 +17,7 @@ function Project.identify(): { id: string, name: string }
 	return { id = "local_" .. string.gsub(game.Name, "[^%w]", "_"), name = game.Name }
 end
 
--- Only looks in PlayCheck's own folders and at tagged modules; never at the
+-- Only looks in 3MD PlayCheck's own folders and at tagged modules; never at the
 -- whole place.
 function Project.testModules(): { ModuleScript }
 	local found = {}
@@ -73,7 +73,7 @@ local function folder(name: string): Instance
 end
 
 function Project.addModule(folderName: string, name: string, text: string): (boolean, any)
-	return Project.change(`PlayCheck: add {name}`, function()
+	return Project.change(`3MD PlayCheck: add {name}`, function()
 		local parent = folder(folderName)
 		local unique, number = name, 1
 		while parent:FindFirstChild(unique) do
@@ -89,13 +89,13 @@ function Project.addModule(folderName: string, name: string, text: string): (boo
 end
 
 function Project.setSource(module: ModuleScript, text: string): (boolean, any)
-	return Project.change(`PlayCheck: update {module.Name}`, function()
+	return Project.change(`3MD PlayCheck: update {module.Name}`, function()
 		ScriptEditorService:UpdateSourceAsync(module, function() return text end)
 		return module
 	end)
 end
 
--- What PlayCheck has added to this place, for the Settings page.
+-- What 3MD PlayCheck has added to this place, for the Settings page.
 function Project.installed(): { Instance }
 	local list = {}
 	for _, name in FOLDERS do
@@ -106,7 +106,7 @@ function Project.installed(): { Instance }
 end
 
 function Project.removeAll(): (boolean, any)
-	return Project.change("PlayCheck: remove from place", function()
+	return Project.change("3MD PlayCheck: remove from place", function()
 		local count = 0
 		for _, item in Project.installed() do
 			item.Parent = nil -- not Destroy, so Undo can bring it back

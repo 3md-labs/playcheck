@@ -6,7 +6,7 @@ local Config = {}
 
 Config.VERSION = "0.9.0"
 Config.API_VERSION = 1
-Config.ICON = "" -- toolbar image; set once the icon has been uploaded
+Config.ICON = "rbxassetid://96228044238225" -- toolbar image
 
 -- Starting points only. Roblox does not publish universal requirements, and
 -- Studio on a desktop PC does not behave like a player's device.

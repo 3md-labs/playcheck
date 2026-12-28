@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "PlayCheck report",
+  "title": "3MD PlayCheck report",
   "type": "object",
   "required": ["schema", "tool", "runId", "outcome", "summary", "tests"],
   "properties": {

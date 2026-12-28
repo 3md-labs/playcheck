@@ -13,7 +13,7 @@ return {
 	label = "Pro",
 	render = function(_context: any): { any }
 		local out = {
-			Kit.text("PlayCheck Pro", { size = 22, font = Theme.bold, wrap = true }),
+			Kit.text("3MD PlayCheck Pro", { size = 22, font = Theme.bold, wrap = true }),
 			Kit.dim(
 				"A separate one-time purchase for people who want the extras below. It is not for sale yet. Everything in this free edition stays free, with no limits on tests, runs or exports.",
 				{ size = 15, wrap = true }

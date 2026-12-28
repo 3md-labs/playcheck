@@ -1,12 +1,12 @@
-![PlayCheck](assets/brand/banner.png)
+![3MD PlayCheck](assets/brand/banner.png)
 
-# PlayCheck
+# 3MD PlayCheck
 
 Automated tests and playtest scenarios for Roblox Studio. Write a check once, then run it after every change: on the server, with a simulated player, or with several players at the same time.
 
 **Build confidently. Test automatically. Ship better games.**
 
-![The results page showing a failed check with its expected and actual values](assets/screenshots/results.png)
+![A run in the demo place: the tests play the game, one objective is stuck, and the result shows what was expected](assets/media/workflow.gif)
 
 ## What it does
 
@@ -21,15 +21,31 @@ Automated tests and playtest scenarios for Roblox Studio. Write a check once, th
 
 It is free, MIT licensed and has no limits on tests, runs or exports.
 
+## See it working
+
+Every picture here comes from a real run in the demo place. For the failures, we changed the demo's scripts on purpose.
+
+| A failed check | What changed since the last run |
+|---|---|
+| ![A failed test with its expected and actual values](assets/screenshots/results.png) | ![A comparison listing one newly failing test](assets/screenshots/compare.png) |
+| **A script error, and the line it came from** | **All your tests in one list** |
+| ![A script error with its script and line number](assets/screenshots/errors.png) | ![The list of tests with their last results](assets/screenshots/tests.png) |
+
+Tests can use several players at once. Here the gate opens only while both stand on a plate:
+
+![Two simulated players step onto two plates and the gate opens](assets/media/multiplayer.gif)
+
 ## Install
 
-Version 0.9.0 is a beta for Windows and is not on the Creator Store yet. macOS is untested.
+This is the first public beta. It has been tested on Windows only; macOS is untested.
 
-1. Build `PlayCheck.rbxm` with `node scripts/build.mjs`, or download it from this repository's releases page once one is published.
+1. Download `PlayCheck.rbxm` from the [latest release](https://github.com/3md-labs/playcheck/releases).
 2. In Studio, open **Plugins**, then **Plugins Folder**, and put the file there.
-3. Restart Studio and press **PlayCheck** in the Plugins tab.
+3. Restart Studio and press **3MD PlayCheck** in the Plugins tab.
 
-To try it on a finished example, open `build/PlayCheckDemo.rbxl` and press **Run all tests**. Five of its tests fail on purpose so you can see what each problem looks like.
+You can also build it yourself with `node scripts/build.mjs`.
+
+To try it on a finished example, download `PlayCheckDemo.rbxl` from the same release, open it in Studio and press **Run all tests**. Five of its tests fail on purpose so you can see what each problem looks like.
 
 ## A first test
 
@@ -63,7 +79,7 @@ Prefer not to write code? A scenario is a list of steps, in Luau or JSON:
 
 ## What it adds to your game
 
-Nothing, until you press a button that says it will. Tests live in `ServerStorage`, which players cannot see, and nothing runs in a live game. **Settings** lists everything PlayCheck has added and can remove it. PlayCheck does not send your code, results or player information anywhere. [Privacy](docs/privacy.md) has the details.
+Nothing, until you press a button that says it will. Tests live in `ServerStorage`, which players cannot see, and nothing runs in a live game. **Settings** lists everything 3MD PlayCheck has added and can remove it. 3MD PlayCheck does not send your code, results or player information anywhere. [Privacy](docs/privacy.md) has the details.
 
 ## Documentation
 
@@ -77,6 +93,6 @@ Nothing, until you press a button that says it will. Tests live in `ServerStorag
 
 ## Contributing
 
-Bug reports, documentation fixes, assertions and extensions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Bug reports, documentation fixes, assertions and extensions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Issues marked [good first issue](https://github.com/3md-labs/playcheck/labels/good%20first%20issue) are a good place to start, and [Discussions](https://github.com/3md-labs/playcheck/discussions) is the place for questions.
 
-PlayCheck is made by 3M Direct Labs. It is not affiliated with or endorsed by Roblox. Roblox and Roblox Studio are trademarks of Roblox Corporation.
+3MD PlayCheck is made by 3M Direct Labs. It is not affiliated with or endorsed by Roblox. Roblox and Roblox Studio are trademarks of Roblox Corporation.

@@ -272,7 +272,7 @@ function Registry:loadExtension(extension: any)
 	if extension.playcheckApi ~= Config.API_VERSION then
 		entry.compatible = false
 		return self:problem(
-			`Extension "{entry.name}" was written for PlayCheck API {tostring(extension.playcheckApi)}; this is API {Config.API_VERSION}. It was not loaded.`
+			`Extension "{entry.name}" was written for 3MD PlayCheck API {tostring(extension.playcheckApi)}; this is API {Config.API_VERSION}. It was not loaded.`
 		)
 	elseif type(extension.setup) ~= "function" then
 		entry.compatible = false

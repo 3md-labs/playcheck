@@ -95,9 +95,9 @@
           1
         ],
         "Color": [
-          0.72,
-          0.7,
-          0.66
+          0.87,
+          0.8,
+          0.68
         ],
         "Anchored": true,
         "TopSurface": "Smooth",
@@ -129,9 +129,9 @@
           1
         ],
         "Color": [
-          0.72,
-          0.7,
-          0.66
+          0.87,
+          0.8,
+          0.68
         ],
         "Anchored": true,
         "TopSurface": "Smooth",
@@ -267,14 +267,28 @@
         ],
         "Color": [
           0.95,
-          0.75,
-          0.3
+          0.72,
+          0.36
         ],
         "Anchored": true,
         "TopSurface": "Smooth",
         "Material": "Neon"
       },
       "Children": [
+        {
+          "Name": "Glow",
+          "ClassName": "PointLight",
+          "Properties": {
+            "Color": [
+              1,
+              0.84,
+              0.64
+            ],
+            "Range": 10,
+            "Brightness": 0.75,
+            "Shadows": false
+          }
+        },
         {
           "Name": "Prompt",
           "ClassName": "ProximityPrompt",
@@ -372,6 +386,302 @@
             "Anchored": true,
             "TopSurface": "Smooth",
             "Material": "SmoothPlastic"
+          },
+          "Children": []
+        },
+        {
+          "Name": "Leg",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.95,
+              1.5,
+              0.95
+            ],
+            "CFrame": [
+              -16.5,
+              1.25,
+              28,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.2,
+              0.22,
+              0.3
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Arm",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.8,
+              1.9,
+              0.9
+            ],
+            "CFrame": [
+              -17.425,
+              3,
+              28,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.95,
+              0.8,
+              0.65
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Eye",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.14,
+              0.24,
+              0.06
+            ],
+            "CFrame": [
+              -16.275,
+              4.65,
+              28.61,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.1,
+              0.1,
+              0.12
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Leg",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.95,
+              1.5,
+              0.95
+            ],
+            "CFrame": [
+              -15.5,
+              1.25,
+              28,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.2,
+              0.22,
+              0.3
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Arm",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.8,
+              1.9,
+              0.9
+            ],
+            "CFrame": [
+              -14.575,
+              3,
+              28,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.95,
+              0.8,
+              0.65
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Eye",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.14,
+              0.24,
+              0.06
+            ],
+            "CFrame": [
+              -15.725,
+              4.65,
+              28.61,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.1,
+              0.1,
+              0.12
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Hair",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.35,
+              0.45,
+              1.35
+            ],
+            "CFrame": [
+              -16,
+              5.2,
+              28,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.75,
+              0.74,
+              0.72
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "HairBack",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.35,
+              0.9,
+              0.3
+            ],
+            "CFrame": [
+              -16,
+              4.8,
+              27.45,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.75,
+              0.74,
+              0.72
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
           },
           "Children": []
         },
@@ -770,6 +1080,302 @@
               "Children": []
             },
             {
+              "Name": "Leg",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.95,
+                  1.5,
+                  0.95
+                ],
+                "CFrame": [
+                  -14.5,
+                  1.25,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.2,
+                  0.22,
+                  0.3
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Arm",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.8,
+                  1.9,
+                  0.9
+                ],
+                "CFrame": [
+                  -15.425,
+                  3,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.95,
+                  0.8,
+                  0.65
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Eye",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.14,
+                  0.24,
+                  0.06
+                ],
+                "CFrame": [
+                  -14.275,
+                  4.65,
+                  -17.39,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.1,
+                  0.1,
+                  0.12
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Leg",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.95,
+                  1.5,
+                  0.95
+                ],
+                "CFrame": [
+                  -13.5,
+                  1.25,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.2,
+                  0.22,
+                  0.3
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Arm",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.8,
+                  1.9,
+                  0.9
+                ],
+                "CFrame": [
+                  -12.575,
+                  3,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.95,
+                  0.8,
+                  0.65
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Eye",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.14,
+                  0.24,
+                  0.06
+                ],
+                "CFrame": [
+                  -13.725,
+                  4.65,
+                  -17.39,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.1,
+                  0.1,
+                  0.12
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Hair",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  1.35,
+                  0.45,
+                  1.35
+                ],
+                "CFrame": [
+                  -14,
+                  5.2,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.33,
+                  0.19,
+                  0.11
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "HairBack",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  1.35,
+                  0.9,
+                  0.3
+                ],
+                "CFrame": [
+                  -14,
+                  4.8,
+                  -18.55,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.33,
+                  0.19,
+                  0.11
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
               "Name": "Humanoid",
               "ClassName": "Humanoid",
               "Properties": {
@@ -868,6 +1474,302 @@
               "Children": []
             },
             {
+              "Name": "Leg",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.95,
+                  1.5,
+                  0.95
+                ],
+                "CFrame": [
+                  13.5,
+                  1.25,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.2,
+                  0.22,
+                  0.3
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Arm",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.8,
+                  1.9,
+                  0.9
+                ],
+                "CFrame": [
+                  12.575,
+                  3,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.95,
+                  0.8,
+                  0.65
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Eye",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.14,
+                  0.24,
+                  0.06
+                ],
+                "CFrame": [
+                  13.725,
+                  4.65,
+                  -17.39,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.1,
+                  0.1,
+                  0.12
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Leg",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.95,
+                  1.5,
+                  0.95
+                ],
+                "CFrame": [
+                  14.5,
+                  1.25,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.2,
+                  0.22,
+                  0.3
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Arm",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.8,
+                  1.9,
+                  0.9
+                ],
+                "CFrame": [
+                  15.425,
+                  3,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.95,
+                  0.8,
+                  0.65
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Eye",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  0.14,
+                  0.24,
+                  0.06
+                ],
+                "CFrame": [
+                  14.275,
+                  4.65,
+                  -17.39,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.1,
+                  0.1,
+                  0.12
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "Hair",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  1.35,
+                  0.45,
+                  1.35
+                ],
+                "CFrame": [
+                  14,
+                  5.2,
+                  -18,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.16,
+                  0.12,
+                  0.12
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
+              "Name": "HairBack",
+              "ClassName": "Part",
+              "Properties": {
+                "Size": [
+                  1.35,
+                  0.9,
+                  0.3
+                ],
+                "CFrame": [
+                  14,
+                  4.8,
+                  -18.55,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "Color": [
+                  0.16,
+                  0.12,
+                  0.12
+                ],
+                "Anchored": true,
+                "TopSurface": "Smooth",
+                "Material": "SmoothPlastic",
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              },
+              "Children": []
+            },
+            {
               "Name": "Humanoid",
               "ClassName": "Humanoid",
               "Properties": {
@@ -877,6 +1779,3169 @@
               }
             }
           ]
+        }
+      ]
+    },
+    {
+      "Name": "Scenery",
+      "ClassName": "Folder",
+      "Children": [
+        {
+          "Name": "PathStone",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6.5,
+              0.2,
+              3.2
+            ],
+            "CFrame": [
+              -0.2,
+              0.52,
+              24,
+              0.99863,
+              0,
+              -0.05234,
+              0,
+              1,
+              0,
+              0.05234,
+              0,
+              0.99863
+            ],
+            "Color": [
+              0.56,
+              0.54,
+              0.52
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Slate",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "PathStone",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5.5,
+              0.2,
+              3.2
+            ],
+            "CFrame": [
+              0.3,
+              0.52,
+              20.2,
+              0.99756,
+              0,
+              0.06976,
+              0,
+              1,
+              0,
+              -0.06976,
+              0,
+              0.99756
+            ],
+            "Color": [
+              0.56,
+              0.54,
+              0.52
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Slate",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "PathStone",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6.5,
+              0.2,
+              3.2
+            ],
+            "CFrame": [
+              -0.2,
+              0.52,
+              16.4,
+              0.99863,
+              0,
+              -0.05234,
+              0,
+              1,
+              0,
+              0.05234,
+              0,
+              0.99863
+            ],
+            "Color": [
+              0.56,
+              0.54,
+              0.52
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Slate",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "PathStone",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5.5,
+              0.2,
+              3.2
+            ],
+            "CFrame": [
+              0.3,
+              0.52,
+              12.600000000000001,
+              0.99756,
+              0,
+              0.06976,
+              0,
+              1,
+              0,
+              -0.06976,
+              0,
+              0.99756
+            ],
+            "Color": [
+              0.56,
+              0.54,
+              0.52
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Slate",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LampPost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.4,
+              6,
+              0.4
+            ],
+            "CFrame": [
+              -6.5,
+              3.5,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.16,
+              0.17,
+              0.2
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Metal",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LampLight",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1,
+              1.2,
+              1
+            ],
+            "CFrame": [
+              -6.5,
+              7,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              1,
+              0.8,
+              0.5
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Neon",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": [
+            {
+              "Name": "Glow",
+              "ClassName": "PointLight",
+              "Properties": {
+                "Color": [
+                  1,
+                  0.84,
+                  0.64
+                ],
+                "Range": 22,
+                "Brightness": 0.75,
+                "Shadows": false
+              }
+            }
+          ]
+        },
+        {
+          "Name": "LampCap",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.4,
+              0.3,
+              1.4
+            ],
+            "CFrame": [
+              -6.5,
+              7.75,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.16,
+              0.17,
+              0.2
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Metal",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LampPost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.4,
+              6,
+              0.4
+            ],
+            "CFrame": [
+              6.5,
+              3.5,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.16,
+              0.17,
+              0.2
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Metal",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LampLight",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1,
+              1.2,
+              1
+            ],
+            "CFrame": [
+              6.5,
+              7,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              1,
+              0.8,
+              0.5
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Neon",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": [
+            {
+              "Name": "Glow",
+              "ClassName": "PointLight",
+              "Properties": {
+                "Color": [
+                  1,
+                  0.84,
+                  0.64
+                ],
+                "Range": 22,
+                "Brightness": 0.75,
+                "Shadows": false
+              }
+            }
+          ]
+        },
+        {
+          "Name": "LampCap",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.4,
+              0.3,
+              1.4
+            ],
+            "CFrame": [
+              6.5,
+              7.75,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.16,
+              0.17,
+              0.2
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Metal",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LampPost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.4,
+              6,
+              0.4
+            ],
+            "CFrame": [
+              20,
+              3.5,
+              18,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.16,
+              0.17,
+              0.2
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Metal",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LampLight",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1,
+              1.2,
+              1
+            ],
+            "CFrame": [
+              20,
+              7,
+              18,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              1,
+              0.8,
+              0.5
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Neon",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": [
+            {
+              "Name": "Glow",
+              "ClassName": "PointLight",
+              "Properties": {
+                "Color": [
+                  1,
+                  0.84,
+                  0.64
+                ],
+                "Range": 22,
+                "Brightness": 0.75,
+                "Shadows": false
+              }
+            }
+          ]
+        },
+        {
+          "Name": "LampCap",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.4,
+              0.3,
+              1.4
+            ],
+            "CFrame": [
+              20,
+              7.75,
+              18,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.16,
+              0.17,
+              0.2
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Metal",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LampPost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.4,
+              6,
+              0.4
+            ],
+            "CFrame": [
+              36.5,
+              3.5,
+              18,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.16,
+              0.17,
+              0.2
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Metal",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LampLight",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1,
+              1.2,
+              1
+            ],
+            "CFrame": [
+              36.5,
+              7,
+              18,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              1,
+              0.8,
+              0.5
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Neon",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": [
+            {
+              "Name": "Glow",
+              "ClassName": "PointLight",
+              "Properties": {
+                "Color": [
+                  1,
+                  0.84,
+                  0.64
+                ],
+                "Range": 22,
+                "Brightness": 0.75,
+                "Shadows": false
+              }
+            }
+          ]
+        },
+        {
+          "Name": "LampCap",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.4,
+              0.3,
+              1.4
+            ],
+            "CFrame": [
+              36.5,
+              7.75,
+              18,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.16,
+              0.17,
+              0.2
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Metal",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trunk",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.44,
+              7.199999999999999,
+              1.44
+            ],
+            "CFrame": [
+              -32,
+              3.5999999999999996,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Leaves",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              8.4,
+              4.8,
+              8.4
+            ],
+            "CFrame": [
+              -32,
+              8.4,
+              14,
+              0.98481,
+              0,
+              0.17365,
+              0,
+              1,
+              0,
+              -0.17365,
+              0,
+              0.98481
+            ],
+            "Color": [
+              0.22,
+              0.4,
+              0.27
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LeavesTop",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5.52,
+              4.08,
+              5.52
+            ],
+            "CFrame": [
+              -32,
+              12,
+              14,
+              0.70711,
+              0,
+              0.70711,
+              0,
+              1,
+              0,
+              -0.70711,
+              0,
+              0.70711
+            ],
+            "Color": [
+              0.27,
+              0.48,
+              0.31
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trunk",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.08,
+              5.4,
+              1.08
+            ],
+            "CFrame": [
+              -28,
+              2.7,
+              34,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Leaves",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6.3,
+              3.6,
+              6.3
+            ],
+            "CFrame": [
+              -28,
+              6.3,
+              34,
+              0.64279,
+              0,
+              0.76604,
+              0,
+              1,
+              0,
+              -0.76604,
+              0,
+              0.64279
+            ],
+            "Color": [
+              0.22,
+              0.4,
+              0.27
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LeavesTop",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.14,
+              3.06,
+              4.14
+            ],
+            "CFrame": [
+              -28,
+              9,
+              34,
+              0.08716,
+              0,
+              0.99619,
+              0,
+              1,
+              0,
+              -0.99619,
+              0,
+              0.08716
+            ],
+            "Color": [
+              0.27,
+              0.48,
+              0.31
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trunk",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.56,
+              7.800000000000001,
+              1.56
+            ],
+            "CFrame": [
+              44,
+              3.9000000000000004,
+              6,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Leaves",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              9.1,
+              5.2,
+              9.1
+            ],
+            "CFrame": [
+              44,
+              9.1,
+              6,
+              0.90631,
+              0,
+              0.42262,
+              0,
+              1,
+              0,
+              -0.42262,
+              0,
+              0.90631
+            ],
+            "Color": [
+              0.22,
+              0.4,
+              0.27
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LeavesTop",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5.9799999999999995,
+              4.42,
+              5.9799999999999995
+            ],
+            "CFrame": [
+              44,
+              13,
+              6,
+              0.5,
+              0,
+              0.86603,
+              0,
+              1,
+              0,
+              -0.86603,
+              0,
+              0.5
+            ],
+            "Color": [
+              0.27,
+              0.48,
+              0.31
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trunk",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.2,
+              6,
+              1.2
+            ],
+            "CFrame": [
+              42,
+              3,
+              -14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Leaves",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              7,
+              4,
+              7
+            ],
+            "CFrame": [
+              42,
+              7,
+              -14,
+              0.34202,
+              0,
+              0.93969,
+              0,
+              1,
+              0,
+              -0.93969,
+              0,
+              0.34202
+            ],
+            "Color": [
+              0.22,
+              0.4,
+              0.27
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LeavesTop",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.6,
+              3.4,
+              4.6
+            ],
+            "CFrame": [
+              42,
+              10,
+              -14,
+              -0.25882,
+              0,
+              0.96593,
+              0,
+              1,
+              0,
+              -0.96593,
+              0,
+              -0.25882
+            ],
+            "Color": [
+              0.27,
+              0.48,
+              0.31
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trunk",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.68,
+              8.399999999999999,
+              1.68
+            ],
+            "CFrame": [
+              -34,
+              4.199999999999999,
+              -14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Leaves",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              9.799999999999999,
+              5.6,
+              9.799999999999999
+            ],
+            "CFrame": [
+              -34,
+              9.799999999999999,
+              -14,
+              0.76604,
+              0,
+              0.64279,
+              0,
+              1,
+              0,
+              -0.64279,
+              0,
+              0.76604
+            ],
+            "Color": [
+              0.22,
+              0.4,
+              0.27
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LeavesTop",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6.4399999999999995,
+              4.76,
+              6.4399999999999995
+            ],
+            "CFrame": [
+              -34,
+              14,
+              -14,
+              0.25882,
+              0,
+              0.96593,
+              0,
+              1,
+              0,
+              -0.96593,
+              0,
+              0.25882
+            ],
+            "Color": [
+              0.27,
+              0.48,
+              0.31
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trunk",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.7999999999999998,
+              9,
+              1.7999999999999998
+            ],
+            "CFrame": [
+              -8,
+              4.5,
+              -44,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Leaves",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              10.5,
+              6,
+              10.5
+            ],
+            "CFrame": [
+              -8,
+              10.5,
+              -44,
+              0.96593,
+              0,
+              0.25882,
+              0,
+              1,
+              0,
+              -0.25882,
+              0,
+              0.96593
+            ],
+            "Color": [
+              0.22,
+              0.4,
+              0.27
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LeavesTop",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6.8999999999999995,
+              5.1,
+              6.8999999999999995
+            ],
+            "CFrame": [
+              -8,
+              15,
+              -44,
+              0.64279,
+              0,
+              0.76604,
+              0,
+              1,
+              0,
+              -0.76604,
+              0,
+              0.64279
+            ],
+            "Color": [
+              0.27,
+              0.48,
+              0.31
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trunk",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.44,
+              7.199999999999999,
+              1.44
+            ],
+            "CFrame": [
+              18,
+              3.5999999999999996,
+              -46,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Leaves",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              8.4,
+              4.8,
+              8.4
+            ],
+            "CFrame": [
+              18,
+              8.4,
+              -46,
+              0.5,
+              0,
+              0.86603,
+              0,
+              1,
+              0,
+              -0.86603,
+              0,
+              0.5
+            ],
+            "Color": [
+              0.22,
+              0.4,
+              0.27
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "LeavesTop",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              5.52,
+              4.08,
+              5.52
+            ],
+            "CFrame": [
+              18,
+              12,
+              -46,
+              -0.08716,
+              0,
+              0.99619,
+              0,
+              1,
+              0,
+              -0.99619,
+              0,
+              -0.08716
+            ],
+            "Color": [
+              0.27,
+              0.48,
+              0.31
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Grass",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "FencePost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.6,
+              3.6,
+              0.6
+            ],
+            "CFrame": [
+              35.8,
+              2.2,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "FencePost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.6,
+              3.6,
+              0.6
+            ],
+            "CFrame": [
+              38.8,
+              2.2,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "FencePost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.6,
+              3.6,
+              0.6
+            ],
+            "CFrame": [
+              41.8,
+              2.2,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "FencePost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.6,
+              3.6,
+              0.6
+            ],
+            "CFrame": [
+              44.8,
+              2.2,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "FencePost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.6,
+              3.6,
+              0.6
+            ],
+            "CFrame": [
+              47.8,
+              2.2,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "FencePost",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.6,
+              3.6,
+              0.6
+            ],
+            "CFrame": [
+              50.8,
+              2.2,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "FenceRail",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              15.5,
+              0.4,
+              0.3
+            ],
+            "CFrame": [
+              43.4,
+              3.2,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "FenceRail",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              15.5,
+              0.4,
+              0.3
+            ],
+            "CFrame": [
+              43.4,
+              1.9,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "GatePillar",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.4,
+              9.5,
+              1.6
+            ],
+            "CFrame": [
+              20.6,
+              5,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.5,
+              0.48,
+              0.47
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Cobblestone",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "GatePillar",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.4,
+              9.5,
+              1.6
+            ],
+            "CFrame": [
+              35.4,
+              5,
+              14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.5,
+              0.48,
+              0.47
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Cobblestone",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Planks",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              40,
+              0.12,
+              38
+            ],
+            "CFrame": [
+              0,
+              0.54,
+              -9,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.55,
+              0.38,
+              0.25
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "WoodPlanks",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Rug",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              13,
+              0.08,
+              10
+            ],
+            "CFrame": [
+              0,
+              0.62,
+              -10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.47,
+              0.24,
+              0.3
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Fabric",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "RugInner",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              11,
+              0.1,
+              8
+            ],
+            "CFrame": [
+              0,
+              0.62,
+              -10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.78,
+              0.6,
+              0.42
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Fabric",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "BackWall",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              41,
+              10,
+              1
+            ],
+            "CFrame": [
+              0,
+              5.5,
+              -28.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.87,
+              0.8,
+              0.68
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "SideWall",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1,
+              10,
+              39
+            ],
+            "CFrame": [
+              -20.5,
+              5.5,
+              -9.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.87,
+              0.8,
+              0.68
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "SideWall",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1,
+              10,
+              39
+            ],
+            "CFrame": [
+              20.5,
+              5.5,
+              -9.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.87,
+              0.8,
+              0.68
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trim",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              41.6,
+              0.6,
+              1.5
+            ],
+            "CFrame": [
+              0,
+              10.7,
+              -28.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trim",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.5,
+              0.6,
+              39.6
+            ],
+            "CFrame": [
+              -20.5,
+              10.7,
+              -9.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trim",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.5,
+              0.6,
+              39.6
+            ],
+            "CFrame": [
+              20.5,
+              10.7,
+              -9.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Trim",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              41.6,
+              0.6,
+              1.5
+            ],
+            "CFrame": [
+              0,
+              10.7,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "DoorFrame",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.7,
+              10.2,
+              1.4
+            ],
+            "CFrame": [
+              -4.3,
+              5.6,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "DoorFrame",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.7,
+              10.2,
+              1.4
+            ],
+            "CFrame": [
+              4.3,
+              5.6,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WindowGlass",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4,
+              3.6,
+              1.15
+            ],
+            "CFrame": [
+              -12,
+              6,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              1,
+              0.79,
+              0.46
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Neon",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false,
+            "Transparency": 0.15
+          },
+          "Children": [
+            {
+              "Name": "Glow",
+              "ClassName": "PointLight",
+              "Properties": {
+                "Color": [
+                  1,
+                  0.84,
+                  0.64
+                ],
+                "Range": 12,
+                "Brightness": 0.4,
+                "Shadows": false
+              }
+            }
+          ]
+        },
+        {
+          "Name": "WindowBar",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.3,
+              3.8,
+              1.35
+            ],
+            "CFrame": [
+              -12,
+              6,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.87,
+              0.8,
+              0.68
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WindowBar",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.2,
+              0.3,
+              1.35
+            ],
+            "CFrame": [
+              -12,
+              6,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.87,
+              0.8,
+              0.68
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WindowSill",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.8,
+              0.35,
+              2
+            ],
+            "CFrame": [
+              -12,
+              4,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WindowGlass",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4,
+              3.6,
+              1.15
+            ],
+            "CFrame": [
+              12,
+              6,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              1,
+              0.79,
+              0.46
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Neon",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false,
+            "Transparency": 0.15
+          },
+          "Children": [
+            {
+              "Name": "Glow",
+              "ClassName": "PointLight",
+              "Properties": {
+                "Color": [
+                  1,
+                  0.84,
+                  0.64
+                ],
+                "Range": 12,
+                "Brightness": 0.4,
+                "Shadows": false
+              }
+            }
+          ]
+        },
+        {
+          "Name": "WindowBar",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.3,
+              3.8,
+              1.35
+            ],
+            "CFrame": [
+              12,
+              6,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.87,
+              0.8,
+              0.68
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WindowBar",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.2,
+              0.3,
+              1.35
+            ],
+            "CFrame": [
+              12,
+              6,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.87,
+              0.8,
+              0.68
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WindowSill",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.8,
+              0.35,
+              2
+            ],
+            "CFrame": [
+              12,
+              4,
+              10,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WindowGlass",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4,
+              3.6,
+              1.15
+            ],
+            "CFrame": [
+              0,
+              6,
+              -28.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              1,
+              0.79,
+              0.46
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Neon",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false,
+            "Transparency": 0.15
+          },
+          "Children": [
+            {
+              "Name": "Glow",
+              "ClassName": "PointLight",
+              "Properties": {
+                "Color": [
+                  1,
+                  0.84,
+                  0.64
+                ],
+                "Range": 12,
+                "Brightness": 0.4,
+                "Shadows": false
+              }
+            }
+          ]
+        },
+        {
+          "Name": "WindowBar",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.3,
+              3.8,
+              1.35
+            ],
+            "CFrame": [
+              0,
+              6,
+              -28.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.87,
+              0.8,
+              0.68
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WindowBar",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.2,
+              0.3,
+              1.35
+            ],
+            "CFrame": [
+              0,
+              6,
+              -28.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.87,
+              0.8,
+              0.68
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "SmoothPlastic",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WindowSill",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.8,
+              0.35,
+              2
+            ],
+            "CFrame": [
+              0,
+              4,
+              -28.5,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WardrobeDoor",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.7,
+              6.2,
+              0.2
+            ],
+            "CFrame": [
+              -15,
+              4.1,
+              -12.95,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.52,
+              0.35,
+              0.22
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "WardrobeDoor",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              1.7,
+              6.2,
+              0.2
+            ],
+            "CFrame": [
+              -13,
+              4.1,
+              -12.95,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.52,
+              0.35,
+              0.22
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "CurtainRail",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              7.4,
+              0.25,
+              0.25
+            ],
+            "CFrame": [
+              14,
+              8.7,
+              -14,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.75,
+              0.6,
+              0.35
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Metal",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "TableCloth",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              6.3,
+              0.15,
+              4.3
+            ],
+            "CFrame": [
+              0,
+              3.56,
+              -20,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.85,
+              0.84,
+              0.8
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Fabric",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "TableLamp",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              0.8,
+              1.2,
+              0.8
+            ],
+            "CFrame": [
+              0,
+              4.2,
+              -20,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              1,
+              0.8,
+              0.5
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Neon",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": [
+            {
+              "Name": "Glow",
+              "ClassName": "PointLight",
+              "Properties": {
+                "Color": [
+                  1,
+                  0.84,
+                  0.64
+                ],
+                "Range": 26,
+                "Brightness": 1,
+                "Shadows": false
+              }
+            }
+          ]
+        },
+        {
+          "Name": "BedBase",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.4,
+              1.4,
+              7.5
+            ],
+            "CFrame": [
+              -8.5,
+              1.3,
+              -23.8,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Blanket",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.5,
+              0.5,
+              5
+            ],
+            "CFrame": [
+              -8.5,
+              2.2,
+              -22.6,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.8,
+              0.47,
+              0.25
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Fabric",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Pillow",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              3,
+              0.6,
+              1.6
+            ],
+            "CFrame": [
+              -8.5,
+              2.3,
+              -26.4,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.95,
+              0.94,
+              0.9
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Fabric",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "BedBase",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.4,
+              1.4,
+              7.5
+            ],
+            "CFrame": [
+              8.5,
+              1.3,
+              -23.8,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.42,
+              0.27,
+              0.17
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Wood",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Blanket",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              4.5,
+              0.5,
+              5
+            ],
+            "CFrame": [
+              8.5,
+              2.2,
+              -22.6,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.33,
+              0.55,
+              0.72
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Fabric",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
+        },
+        {
+          "Name": "Pillow",
+          "ClassName": "Part",
+          "Properties": {
+            "Size": [
+              3,
+              0.6,
+              1.6
+            ],
+            "CFrame": [
+              8.5,
+              2.3,
+              -26.4,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Color": [
+              0.95,
+              0.94,
+              0.9
+            ],
+            "Anchored": true,
+            "TopSurface": "Smooth",
+            "Material": "Fabric",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false
+          },
+          "Children": []
         }
       ]
     }

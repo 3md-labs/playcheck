@@ -58,8 +58,8 @@ return {
 				number("companionPort", "Companion port", "Used only when you press Send to companion."),
 			}, { gap = 14 }),
 			Kit.card({
-				Kit.heading("PlayCheck in this place"),
-				Kit.dim(if #names > 0 then table.concat(names, "\n") else "PlayCheck has added nothing to this place.", { wrap = true }),
+				Kit.heading("3MD PlayCheck in this place"),
+				Kit.dim(if #names > 0 then table.concat(names, "\n") else "3MD PlayCheck has added nothing to this place.", { wrap = true }),
 				#names > 0 and (if ui.confirmRemove
 					then Kit.column({ gap = 8 }, {
 						Kit.text(
@@ -82,12 +82,12 @@ return {
 							end),
 						}),
 					})
-					else Kit.button("Remove PlayCheck from this place", function()
+					else Kit.button("Remove 3MD PlayCheck from this place", function()
 						ui.confirmRemove = true
 						store:changed()
 					end, { style = "danger" })) or false,
 			}, { gap = 10 }),
-			Kit.dim(`PlayCheck {Config.VERSION} by 3M Direct Labs. Not affiliated with or endorsed by Roblox.`, { wrap = true }),
+			Kit.dim(`3MD PlayCheck {Config.VERSION} by 3M Direct Labs. Not affiliated with or endorsed by Roblox.`, { wrap = true }),
 		}
 	end,
 }

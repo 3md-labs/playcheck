@@ -35,7 +35,7 @@ function Html.render(report: any): string
 	local function add(text: string) table.insert(out, text) end
 	local project = if report.project then report.project.name else "Unknown project"
 	add(
-		`<h1>{e(project)}</h1><p class="dim">PlayCheck run {e(report.runId)}{if report.label ~= "" then `, version {e(report.label)}` else ""}. {e(
+		`<h1>{e(project)}</h1><p class="dim">3MD PlayCheck run {e(report.runId)}{if report.label ~= "" then `, version {e(report.label)}` else ""}. {e(
 			report.startedAt or ""
 		)}, took {e(Util.formatDuration(report.duration))}.</p>`
 	)
@@ -44,7 +44,7 @@ function Html.render(report: any): string
 		add(`<div class="{status}"><b>{report.summary[status]}</b>{Status.LABELS[status]}</div>`)
 	end
 	add("</div>")
-	for _, group in { { "PlayCheck or Studio problems", report.infrastructure }, { "Configuration problems", report.problems } } do
+	for _, group in { { "3MD PlayCheck or Studio problems", report.infrastructure }, { "Configuration problems", report.problems } } do
 		local items = group[2] :: { any }
 		if #items > 0 then
 			add(`<h2>{group[1]}</h2>`)
@@ -110,7 +110,7 @@ function Html.render(report: any): string
 		add(`<li>{e(text)}</li>`)
 	end
 	add("</ul>")
-	return Html.page(`{project} - PlayCheck report`, table.concat(out))
+	return Html.page(`{project} - 3MD PlayCheck report`, table.concat(out))
 end
 
 return Html

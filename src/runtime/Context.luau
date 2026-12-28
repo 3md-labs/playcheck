@@ -11,7 +11,7 @@ local Util = require("../core/Util")
 local Context = {}
 Context.__index = Context
 
--- First stack level outside PlayCheck itself: the line in the test file.
+-- First stack level outside 3MD PlayCheck itself: the line in the test file.
 local function callSite(): string?
 	for level = 3, 40 do
 		local source, line = debug.info(level, "sl")
@@ -306,7 +306,7 @@ end
 function Context:adapter(name: string, method: string?): any
 	local adapter = self._shared.registry.adapters[name]
 	if not adapter then
-		misconfigured(`This test needs the "{name}" adapter. Register it with pc.adapter("{name}", \{ ... }) so PlayCheck knows how to read your game.`)
+		misconfigured(`This test needs the "{name}" adapter. Register it with pc.adapter("{name}", \{ ... }) so 3MD PlayCheck knows how to read your game.`)
 	elseif method and type(adapter[method]) ~= "function" then
 		misconfigured(`The "{name}" adapter needs a {method} function.`)
 	end

@@ -1,11 +1,12 @@
 # What has been tested
 
-Version 0.9.0, 27 December 2026, on Windows 11 with Studio 0.751.0.7511605. **Nothing has been tested on macOS.** Only one developer computer has been used so far. This page describes the Windows beta release candidate, 0.9.0-rc.1.
+Version 0.9.0, 28 December 2026, on Windows 11 with Studio 0.751.0.7511605. **Nothing has been tested on macOS.** Only one developer computer has been used so far.
 
 ## Results
 
 - **Outside Studio:** 47 unit tests of the engine and reports passed, and 5 of the companion.
-- **In Studio:** `PlayCheck.rbxm` was installed in the Plugins folder, and `PlayCheckDemo.rbxl` was opened from the build. Its 28 tests ran in about a minute over three sessions (server, one player, two players). 22 passed. The suite "Expected problems" gave its planned 2 failures, 2 errors, 1 timeout and 1 skip, and one test was correctly marked flaky.
+- **In Studio:** `PlayCheck.rbxm` was installed in the Plugins folder, and `PlayCheckDemo.rbxl` was opened from the build. Its 28 tests ran in about a minute over three sessions (server, one player, two players). 22 passed. The suite "Expected problems" gave its planned 2 failures, 2 errors, 1 timeout and 1 skip, and one test was correctly marked flaky. The final build was run this way twice, with the same result both times.
+- **One thing to know:** in one of those two runs, a player's window did not answer within 15 seconds when it was asked for its measurements. 3MD PlayCheck reported it and carried on. The computer had almost no free memory at that moment. It did not happen in the other run.
 - **Size:** 1,000 small tests ran in under 16 seconds.
 
 ## By feature
@@ -30,20 +31,19 @@ Version 0.9.0, 27 December 2026, on Windows 11 with Studio 0.751.0.7511605. **No
 | JSON, Markdown, HTML export | Yes | Yes | |
 | JSON import | Yes | Yes | Through Studio's file dialog, and refusing damaged files |
 | Saving a report in the place | No | Yes | |
-| Removing PlayCheck, and undo | No | Yes | |
+| Removing 3MD PlayCheck, and undo | No | Yes | |
 | Starter files | No | 6 of 7 | "Objectives, story and inventory" was not run as it is |
 | Every page, wide; main pages, narrow | No | Looked at | |
 | Companion | Yes | Yes | JSON, Markdown and HTML sent from Studio and saved. A missing token was refused. |
-| Installing `PlayCheck.rbxm` in the Plugins folder | No | Yes | Also with PlayCheck Pro installed beside it |
+| Installing `PlayCheck.rbxm` in the Plugins folder | No | Yes | Also with 3MD PlayCheck Pro installed beside it |
 | Joining a session that Studio starts late | No | Yes | Also with a build that forces this case in every session |
 | Installing from the Creator Store | No | **No** | Not published yet |
-| The GitHub workflow | No | No | Its commands were run by hand; it has never run on GitHub |
 | Screen readers, light theme | No | No | The interface is dark only |
 
-## Found by the release candidate tests, and fixed
+## Found while testing 0.9.0, and fixed
 
 - The built demo place had every part at the same spot, so 8 more tests failed. The build now refuses such a file.
-- Studio sometimes loads plugins before a session counts as running. PlayCheck then never started its tests, and the session stayed open.
+- Studio sometimes loads plugins before a session counts as running. 3MD PlayCheck then never started its tests, and the session stayed open.
 - The companion could not be reached: Studio blocks `127.0.0.1` but allows `localhost`.
 - A run with a failed session said "0 tests need attention". It now says how many tests did not run.
 

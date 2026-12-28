@@ -21,8 +21,8 @@ function Collector.new(context: string, onEntry: ((any) -> ())?)
 	return self
 end
 
--- `ours` marks messages PlayCheck itself printed.
-local function ours(text: string): boolean return string.find(text, "PlayCheckRuntime", 1, true) ~= nil or string.sub(text, 1, 11) == "[PlayCheck]" end
+-- `ours` marks messages 3MD PlayCheck itself printed.
+local function ours(text: string): boolean return string.find(text, "PlayCheckRuntime", 1, true) ~= nil or string.sub(text, 1, 15) == "[3MD PlayCheck]" end
 
 function Collector:add(level: string, message: string, trace: string?, script: string?, context: string?)
 	if ours(message) or (trace and trace ~= "" and ours(trace) and not string.find(trace, "\n", 1, true)) then return end
@@ -58,7 +58,7 @@ function Collector:add(level: string, message: string, trace: string?, script: s
 end
 
 function Collector:start(collectWarnings: boolean)
-	-- Messages logged before PlayCheck arrived, for example by start-up scripts.
+	-- Messages logged before 3MD PlayCheck arrived, for example by start-up scripts.
 	for _, item in LogService:GetLogHistory() do
 		if item.messageType == Enum.MessageType.MessageError then
 			self:add("error", item.message)
